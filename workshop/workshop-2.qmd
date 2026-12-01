@@ -200,7 +200,7 @@ Lehn dich zurück und schau zu. Ich zeige einen offenen Pull request im Kochbuch
 4.  **Merge pull request**, **Confirm merge**
 
 ::: {.notes}
-3 Minuten. Der Pull request ist ein neuer von rainbow-train (eine Zeile mehr im eigenen Rezept), am Morgen angelegt, Titel beginnt mit «Demo». Zuerst sagen, was passiert (die vier Punkte), dann machen. Zwei Browser: larnsce liest und kommentiert, rainbow-train antwortet, larnsce mergt.
+3 Minuten. Der Pull request ist ein neuer von rainbow-train (eine Zeile mehr im eigenen Rezept), er ist angelegt (Nummer 25), Titel beginnt mit «Demo». Zuerst sagen, was passiert (die vier Punkte), dann machen. Zwei Browser: larnsce liest und kommentiert, rainbow-train antwortet, larnsce mergt.
 :::
 
 ## Review zu zweit {.smaller}
@@ -211,11 +211,11 @@ Lehn dich zurück und schau zu. Ich zeige einen offenen Pull request im Kochbuch
 Ihr arbeitet zu zweit in einem Breakout-Raum, 15 Minuten. Jede Person liest den Pull request der anderen. Die Schritte zum Durcharbeiten: [gitklar.ch/airetreat-01/review-zu-zweit.html](https://gitklar.ch/airetreat-01/review-zu-zweit.html)
 
 1.  Öffne den Pull request deiner Partnerin oder deines Partners in `gitklar/kochbuch`.
-2.  Rechts unter **Reviewers**: Trag die andere Person ein. So bittet ihr euch gegenseitig um ein Review.
+2.  In deinem eigenen Pull request, rechts unter **Reviewers**: Trag die andere Person ein. So bittet ihr euch gegenseitig um ein Review.
 3.  Reiter **Files changed**: Lies das Rezept und such nach den drei Dingen unten.
 4.  Schreib mindestens einen Kommentar auf eine Zeile (das Plus am Zeilenanfang).
 5.  Antworte auf den Kommentar an deinem Rezept mit einem Commit: in GitHub Desktop ändern, committen, pushen.
-6.  **Review changes**, **Approve**, **Submit review**. Dann **Merge pull request**.
+6.  **Review changes**, **Approve**, **Submit review**. Dann **Merge pull request**, **Confirm merge**.
 :::
 
 **Findet:** für wie viele Personen das Rezept ist, eine Zutat ohne Menge oder Einheit, und einen Schritt, bei dem ihr nachfragen würdet.
@@ -223,7 +223,7 @@ Ihr arbeitet zu zweit in einem Breakout-Raum, 15 Minuten. Jede Person liest den 
 {{< countdown "15:00" >}}
 
 ::: {.notes}
-09:45, 15 Minuten, bis 10:00. Die Paare entstehen jetzt aus den Anwesenden mit einem offenen Pull request. Wer keinen hat, kommt als zweite Person für das Review zu einem Paar. Für alle, die fehlen, merge ich nach dem Workshop. OFFEN: Die Suchliste ist ein Vorschlag, sie braucht deine Durchsicht. Bei 09:55 als Nachricht an alle Räume: noch fünf Minuten. Ihr mergt den Pull request der anderen Person, nicht den eigenen.
+09:45, 15 Minuten, bis 10:00. Die Paare entstehen jetzt aus den Anwesenden mit einem offenen Pull request. Wer keinen hat, kommt als zweite Person für das Review zu einem Paar. Für alle, die fehlen, merge ich nach dem Workshop. Wessen Rezept schon gemergt ist, hat einen neuen Pull request von mir (Nummern 21 bis 24, Korrekturen an der Form): Der zählt als ihrer, die Partnerin oder der Partner liest und mergt ihn. Die Pull requests mit «Demo» im Titel bleiben offen. Bei 09:55 als Nachricht an alle Räume: noch fünf Minuten. Ihr mergt den Pull request der anderen Person, nicht den eigenen.
 :::
 
 ## Ein Merge erscheint im Buch {.smaller}
@@ -253,14 +253,14 @@ Was ich gleich mache:
 1.  Zwei Pull requests ändern dieselbe Zeile in `inhalt.csv`
 2.  Der erste wird gemergt
 3.  Beim zweiten meldet GitHub einen Konflikt: **Resolve conflicts**
-4.  Ich wähle, was bleibt, und merge
+4.  Ich wähle, was bleibt. Dann wird auch der zweite gemergt
 
 ::: hand
 Niemand klickt mit. Ein Konflikt ist kein Fehler, er ist eine Frage an dich.
 :::
 
 ::: {.notes}
-10:05, 5 Minuten für diese Folie und die Demo. Erst die vier Punkte vorlesen, dann im Browser machen. Die Zeichen im Editor nennen: Zwischen den Markierungen stehen beide Fassungen, ich lösche, was nicht bleibt, und die Markierungen dazu. TODO: vorher durchspielen.
+10:05, 5 Minuten für diese Folie und die Demo. Erst die vier Punkte vorlesen, dann im Browser machen. Die Zeichen im Editor nennen: Zwischen den Markierungen stehen beide Fassungen, ich lösche, was nicht bleibt, und die Markierungen dazu. Den Konflikt löse ich als rainbow-train, den Merge danach mache ich als larnsce: Auch ich merge nicht den eigenen Pull request.
 :::
 
 # Dein eigenes Projekt {background-color="#1e5a46"}
@@ -428,7 +428,7 @@ Du möchtest Unterstützung an deinem Projekt? Lade mich ein: `larnsce` unter **
 {{< countdown "15:00" >}}
 
 ::: {.notes}
-10:35, 15 Minuten, bis 10:50. Wer kein Projekt hat, arbeitet mit dem Übungsordner: Den Link zu `uebung-projekt.zip` stelle ich in den Zoom-Chat, bevor die Räume öffnen. Herunterladen, entpacken, nach «Dokumente» verschieben, dann dieselben Schritte wie alle. Auf Windows entsteht beim Entpacken oft ein Ordner im Ordner (`uebung-projekt/uebung-projekt`), der innere ist der richtige. Im Ordner liegen mit Absicht eine Datei `passwort.txt` und ein Ordner `fotos`: Wer den Ordner prüft, findet beides und lässt es aus dem Commit. Niemand muss den Bildschirm teilen. Die Räume werden nicht aufgezeichnet. Bei 10:47 als Nachricht an alle Räume: noch drei Minuten. Wer nicht fertig wird, macht mit der Seite weiter. Die Einladung am Ende der Folie laut sagen: Wer Unterstützung möchte, lädt larnsce als Collaborator ein, und ich melde mich im Repository. Schlusssatz nach der Rückkehr: Ab jetzt ist der geklonte Ordner dein Projekt. Der alte bekommt die Endung «alt».
+10:35, 15 Minuten, bis 10:50. Wer kein Projekt hat, arbeitet mit dem Übungsordner: Den Link zu `uebung-projekt.zip` stelle ich in den Zoom-Chat, bevor die Räume öffnen. Herunterladen, entpacken, nach «Dokumente» verschieben, dann dieselben Schritte wie alle. Auf Windows entsteht beim Entpacken oft ein Ordner im Ordner (`uebung-projekt/uebung-projekt`), der innere ist der richtige. Im Ordner liegen mit Absicht eine Datei `passwort.txt` und ein Ordner `fotos`: Wer den Ordner prüft, findet beides und lässt es aus dem Commit. Niemand muss den Bildschirm teilen. Die Räume werden nicht aufgezeichnet. Bei 10:45 als Nachricht an alle Räume: noch fünf Minuten. Wer nicht fertig wird, macht mit der Seite weiter. Die Einladung am Ende der Folie laut sagen: Wer Unterstützung möchte, lädt larnsce als Collaborator ein, und ich melde mich im Repository. Schlusssatz nach der Rückkehr: Ab jetzt ist der geklonte Ordner dein Projekt. Der alte bekommt die Endung «alt».
 :::
 
 # Aufgaben und Projekte {background-color="#1e5a46"}

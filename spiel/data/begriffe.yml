@@ -139,7 +139,7 @@ begriffe:
     gruppe: "Git und GitHub"
     uebersetzt: "«Zusammenführungskonflikt», «Merge-Konflikt»"
     kurz: "zwei Fassungen derselben Zeilen, Git fragt dich"
-    bedeutung: "Ein Merge conflict entsteht, wenn zwei Branches dieselben Zeilen derselben Datei verschieden geändert haben und Git nicht wissen kann, welche Fassung du willst. Git hält an, markiert beide Fassungen in der Datei und wartet, bis du dich entscheidest. Das ist kein Fehler. Git rät nur nicht. Im Workshop 2 entsteht einer, wenn alle ihre Zeile ans Ende von `inhalt.csv` im Kochbuch schreiben."
+    bedeutung: "Ein Merge conflict entsteht, wenn zwei Branches dieselben Zeilen derselben Datei verschieden geändert haben und Git nicht wissen kann, welche Fassung du willst. Git hält an, markiert beide Fassungen in der Datei und wartet, bis du dich entscheidest. Das ist kein Fehler. Git rät nur nicht. Im Workshop 2 zeige ich einen an der Datei `inhalt.csv` im Kochbuch."
     wo: "GitHub Desktop, Hinweisfenster beim Mergen; auf github.com der Knopf **Resolve conflicts**"
     bild: "github-pull-request"
 
