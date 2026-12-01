@@ -289,6 +289,49 @@ Noch keinen Ordner vorbereitet? Das ist in Ordnung. Du bekommst gleich einen Üb
 Eine Minute. Die Fragen stehen auf der Seite «Dein eigenes Projekt vorbereiten». Die meisten haben sie noch nicht beantwortet, das ist in Ordnung: Wir beantworten sie jetzt, und wer keinen Ordner hat, arbeitet mit dem Übungsordner, den Link stelle ich vor den Breakout-Räumen in den Chat. Ein versteckter Ordner `.git` im eigenen Ordner kann vorkommen, wie bei der Übung in Workshop 1. Er wird nicht mitkopiert. Das behandle ich heute nicht eigens.
 :::
 
+## Was ist eine Textdatei? {.smaller}
+
+Dieselbe Zutatenliste, zweimal gespeichert. So liegt sie auf deinem Laptop.
+
+:::::: columns
+::: {.column width="48%"}
+**`rezept.md`**
+
+```text
+## Zutaten
+
+- 250 g Mehl
+- 2 Eier
+```
+
+In der Datei stehen die Zeichen, die du getippt hast, und sonst nichts.
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+**`rezept.docx`**
+
+```text
+PK���···�·Ð|�]�Æ�qÊ···:�··
+[Content_Types].xml}PÍNÃ0�~�(W
+word/document.xml��Ë�Â0�E�%do
+��>Vºs§�w±�ÛB3��ÔÚ¿7�D�ÁÍ�.s
+```
+
+Word verpackt deine Wörter zusammen mit Schrift, Rändern und Bildern. Lesen kann sie Word.
+:::
+::::::
+
+::: hand
+Textdatei: `.md`, `.csv`, `.txt`. Verpackt: `.docx`, `.xlsx`, `.pptx`, `.pdf`.
+:::
+
+::: {.notes}
+Eine Minute. Bei «Text» denken die meisten an geschriebene Wörter, und ein Word-Dokument ist voller Wörter. Gemeint ist etwas anderes: In einer Textdatei stehen die Zeichen, die du getippt hast, eines nach dem anderen, und sonst nichts. Links das Rezept als Markdown-Datei: Was gespeichert ist, kannst du lesen. Rechts dieselbe Zutatenliste als Word-Datei, so wie sie gespeichert ist: «250 g Mehl» kommt darin nicht lesbar vor. Eine Word-Datei ist ein Paket aus mehreren Dateien, zusammengepresst wie ein ZIP-Archiv. Word packt es beim Öffnen aus und zeigt dir die Seite. Git packt nichts aus, es vergleicht, was gespeichert ist. Darum die nächste Folie. Wer es zu Hause prüfen will, unter Windows: Rechtsklick auf die Datei, Öffnen mit, Editor. Auf dem Mac geht der Test mit TextEdit nicht, TextEdit öffnet Word-Dateien wie Word.
+:::
+
 ## Was zeigt Git bei Word und Excel? {.smaller}
 
 ![](bilder/zeichnung-formate.svg){width="74%" fig-alt="Zeichnung mit zwei Feldern. Links die Textdatei rezept.md: Die alte Zeile 200 g Mehl steht rot mit einem Minus, die neue Zeile 250 g Mehl grün mit einem Plus, darunter steht jede geänderte Zeile. Rechts die Word-Datei angebot.docx: eine graue Fläche und der Satz Die Datei hat sich geändert, darunter steht dass sie sich geändert hat."}
@@ -296,7 +339,7 @@ Eine Minute. Die Fragen stehen auf der Seite «Dein eigenes Projekt vorbereiten�
 Git bewahrt jede Fassung von jeder Datei auf, auch von Word und Excel. Zeile für Zeile lesen kannst du die Änderung bei Textdateien.
 
 ::: {.notes}
-Die Frage kam aus der Gruppe: Mein Projekt besteht nicht aus Textdateien, funktioniert das Nachverfolgen dann wie beim Rezept? Links: Bei Text (`.md`, `.csv`, `.txt`, Code) zeigt GitHub Desktop im Reiter Changes jede geänderte Zeile, rot die alte, grün die neue. Darum war das Rezept eine Markdown-Datei und eine CSV-Datei. Rechts: Bei Word, Excel, PowerPoint und PDF zeigt GitHub Desktop, dass sich die Datei geändert hat, den Inhalt zeigt es nicht. Bei Bildern stehen altes und neues Bild nebeneinander. Solche Dateien dürfen ins Repository: Jede Fassung bleibt erhalten, und du kannst zu jeder zurück. Was fehlt, ist der lesbare Vergleich. Dafür schreibst du in die Commit-Nachricht, was sich geändert hat. Die Zeichnung kann ein echtes Bildschirmfoto aus GitHub Desktop ersetzen, beide Fälle nebeneinander, als Datei `bilder/formate-github-desktop.png`.
+Die Frage kam aus der Gruppe: Mein Projekt besteht nicht aus Textdateien, funktioniert das Nachverfolgen dann wie beim Rezept? Git vergleicht, was gespeichert ist. Links: Bei Text (`.md`, `.csv`, `.txt`, Code) zeigt GitHub Desktop im Reiter Changes jede geänderte Zeile, rot die alte, grün die neue. Darum war das Rezept eine Markdown-Datei und eine CSV-Datei. Rechts: Bei Word, Excel, PowerPoint und PDF zeigt GitHub Desktop, dass sich die Datei geändert hat, den Inhalt zeigt es nicht. Bei Bildern stehen altes und neues Bild nebeneinander. Solche Dateien dürfen ins Repository: Jede Fassung bleibt erhalten, und du kannst zu jeder zurück. Was fehlt, ist der lesbare Vergleich. Dafür schreibst du in die Commit-Nachricht, was sich geändert hat. Die Zeichnung kann ein echtes Bildschirmfoto aus GitHub Desktop ersetzen, beide Fälle nebeneinander, als Datei `bilder/formate-github-desktop.png`.
 :::
 
 ## Was ich gleich mache {.smaller}
