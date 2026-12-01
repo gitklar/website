@@ -115,7 +115,7 @@ Lehn dich zurück und schau zu. Ich zeige einen offenen Pull request im Kochbuch
 4.  **Merge pull request**, **Confirm merge**
 
 ::: {.notes}
-3 Minuten. OFFEN: welchen offenen Pull request ich zeige und merge. Zuerst sagen, was passiert (die vier Punkte), dann machen. Zwei Browser: larnsce liest und kommentiert, rainbow-train antwortet, larnsce mergt.
+3 Minuten. Der Pull request ist ein neuer von rainbow-train (eine Zeile mehr im eigenen Rezept), am Morgen angelegt, Titel beginnt mit «Demo». Zuerst sagen, was passiert (die vier Punkte), dann machen. Zwei Browser: larnsce liest und kommentiert, rainbow-train antwortet, larnsce mergt.
 :::
 
 ## Review zu zweit {.smaller}
@@ -145,14 +145,14 @@ Ihr arbeitet zu zweit in einem Breakout-Raum, 20 Minuten. Jede Person liest den 
 
 [Ich bin dran]{.dran .ich}
 
-Aus dem Repository `kochbuch` entsteht ein Buch im Internet: **kochbuch.gitklar.ch**
+Aus dem Repository `kochbuch` entsteht ein Buch. Heute siehst du es auf meinem Laptop.
 
 ::: hand
-**OFFEN:** live zeigen oder Bildschirmfoto. Die Durchsicht des Buchs bis Freitag, 27. November, entscheidet. Datei für den Ersatz: `bilder/kochbuch-buch.png`.
+Ab dem 16. Dezember steht es im Internet: **kochbuch.gitklar.ch**
 :::
 
 ::: {.notes}
-10:07, 3 Minuten. Das Buch neu laden: Die Rezepte, die ihr soeben gemergt habt, stehen drin. Ein Merge auf main löst den Bau des Buchs aus.
+10:07, 3 Minuten. Im Terminal im Ordner `kochbuch` die drei Befehle aus `buch/README.md`: `git switch buch && git fetch origin && git merge --no-edit origin/main`, dann `quarto render`, dann `open _book/index.html`. Die Rezepte, die ihr soeben gemergt habt, stehen drin. Später löst ein Merge auf main den Bau des Buchs aus.
 :::
 
 # Ein Konflikt {background-color="#1e5a46"}
@@ -321,7 +321,7 @@ Ich zeige ein Projekt, an dem ich arbeite.
 -   **Board:** dieselben Issues in Spalten, von «offen» bis «erledigt»
 
 ::: {.notes}
-10:53, 7 Minuten. OFFEN: welches Projekt ich zeige. Es braucht Issues, Labels und ein Board, die in einer aufgezeichneten Sitzung gezeigt werden dürfen. TODO: vorbereiten.
+10:53, 7 Minuten. Das Projekt ist openwashdata: die Issues in <https://github.com/openwashdata/data/issues>, ein Datensatz pro Issue. Das Board «Dataset pipeline»: <https://github.com/orgs/openwashdata/projects/3>, Ansicht Pipeline (Spalten Idea, Contacted, In work, In review, Published), dann Ansicht All datasets (Tabelle). Eine Karte in eine andere Spalte ziehen. Zum Schluss 30 Sekunden, was mehr geht: <https://github.com/orgs/the-turing-way/projects/12> und <https://github.com/orgs/activist-org/projects/1>.
 :::
 
 ## Dein erstes Issue {.smaller}
@@ -374,12 +374,8 @@ Ein Satz an den Agenten: «Bring diesen Ordner als privates Repository auf GitHu
 
 gitklar ist kein KI-Kurs. Es gibt dir Grundlagen für sicheres und nachvollziehbares Arbeiten.
 
-::: hand
-**OFFEN:** Link zum Screencast.
-:::
-
 ::: {.notes}
-Der Agent stellt die vier Fragen an den Ordner nicht von selbst. Er committet, was da ist. Darum stellst du sie vorher. TODO: Screencast anschauen und entscheiden, ob der Link hier steht.
+Der Agent stellt die vier Fragen an den Ordner nicht von selbst. Er committet, was da ist. Darum stellst du sie vorher.
 :::
 
 ## Wie du mit mir weiterarbeiten kannst {.smaller}
@@ -396,7 +392,7 @@ Falls du Interesse hast, melde dich bei mir, und wir können ein Angebot ausarbe
 ## Das Kochbuch wird öffentlich {.smaller}
 
 ::: hand
-**OFFEN:** das Datum, an dem das Kochbuch öffentlich wird.
+Am Mittwoch, 16. Dezember, wird das Kochbuch öffentlich.
 :::
 
 -   Öffentlich werden das Repository `kochbuch` und das Buch auf kochbuch.gitklar.ch.
@@ -452,9 +448,11 @@ Erzählt euch, was ihr notiert habt. Was sagt ihr beide? Wo seht ihr es verschie
 Sieben Minuten, jede Person für sich: Füll das Formular aus.
 :::
 
-::: hand
-**OFFEN:** Link und QR-Code zum Feedback-Formular.
-:::
+<!-- QR code: Rscript -e 'png("bilder/feedback-qr.png", width=900, height=900); par(mar=c(0,0,0,0)); plot(qrcode::qr_code("<address below>", ecl="M")); dev.off()' -->
+
+![](bilder/feedback-qr.png){width="260" fig-alt="QR-Code zum Formular für die Rückmeldung"}
+
+<https://larnsce-gitklar-rueckmeldung-kurs.share.connect.posit.cloud/>
 
 {{< countdown "7:00" >}}
 
