@@ -82,7 +82,7 @@ Das sind die Schritte der Übung im Workshop 2. Ihr arbeitet zu zweit in einem B
 2. Entpacke die Datei mit einem Doppelklick. Auf Windows: Rechtsklick, dann **Alle extrahieren…**.
 3. Verschiebe den Ordner `uebung-projekt` nach «Dokumente». Auf Windows entsteht beim Entpacken oft ein Ordner im Ordner, `uebung-projekt/uebung-projekt`. Nimm den inneren.
 
-Im Ordner liegen drei Dateien: `reiseplan.md`, `packliste.csv` und `passwort.txt`. Der Inhalt ist erfunden.
+Im Ordner liegen drei Dateien, `reiseplan.md`, `packliste.csv` und `passwort.txt`, und ein Ordner `fotos` mit drei Bildern. Der Inhalt ist erfunden.
 
 ### Schritt 1: ein privates Repository anlegen
 
@@ -104,7 +104,7 @@ Im Ordner liegen drei Dateien: `reiseplan.md`, `packliste.csv` und `passwort.txt
 
 1. Klicke in GitHub Desktop im Menü auf **Repository**, dann auf **Show in Finder**. Auf Windows heisst der Eintrag **Show in Explorer**. Der geklonte Ordner öffnet sich. Darin liegt die Datei `README.md`.
 2. Öffne in einem zweiten Fenster deinen Projektordner oder den Ordner `uebung-projekt`.
-3. Kopiere die Dateien aus deinem Ordner in den geklonten Ordner.
+3. Kopiere alles aus deinem Ordner in den geklonten Ordner, auch die Unterordner.
 
 ### Schritt 4: den Reiter Changes lesen
 
@@ -112,6 +112,8 @@ Im Ordner liegen drei Dateien: `reiseplan.md`, `packliste.csv` und `passwort.txt
 2. Lies die Liste. Was soll niemand sonst sehen? Im Übungsordner ist es die Datei `passwort.txt`.
 3. Klicke mit der rechten Maustaste auf eine solche Datei, dann auf **Ignore File (Add to .gitignore)**. Die Datei verschwindet aus der Liste, und die Datei `.gitignore` erscheint. Git lässt die Datei von jetzt an weg.
 4. Auf macOS steht oft eine Datei `.DS_Store` in der Liste. Ignoriere sie auf dieselbe Weise.
+5. Soll ein ganzer Ordner nicht auf GitHub, zum Beispiel `fotos` im Übungsordner? Öffne die Datei `.gitignore` im geklonten Ordner mit einem Editor wie Sublime Text. Schreib auf eine neue Zeile den Namen des Ordners mit einem Schrägstrich, also `fotos/`, und speichere. Zurück in GitHub Desktop sind die Dateien aus dem Ordner aus der Liste verschwunden.
+6. Die Datei `.gitignore` beginnt mit einem Punkt. Der Mac zeigt solche Dateien im Finder erst nach **Cmd + Shift + Punkt**. Im Explorer von Windows ist sie ohne Tastenkürzel sichtbar.
 
 ### Schritt 5: Commit und Push
 
@@ -137,7 +139,7 @@ Ich bekomme eine Einladung und melde mich in deinem Repository.
 
 ### Geschafft, wenn
 
-Dein Repository auf GitHub **Private** ist, deine Dateien darin liegen und im Übungsordner die Datei `passwort.txt` fehlt.
+Dein Repository auf GitHub **Private** ist, deine Dateien darin liegen und im Übungsordner die Datei `passwort.txt` und der Ordner `fotos` fehlen.
 
 Ab jetzt ist der geklonte Ordner dein Projekt. Den alten Ordner benennst du um, zum Beispiel mit der Endung `-alt`.
 
