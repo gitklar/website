@@ -21,6 +21,15 @@ format:
       # Plausible analytics, no cookies, as on the rest of the site
       - text: |
           <script defer data-domain="gitklar.ch" src="https://plausible.io/js/script.js"></script>
+    include-after-body:
+      # every link on a slide opens in a new tab, so the deck stays open
+      - text: |
+          <script>
+          document.querySelectorAll('.reveal a[href^="http"]').forEach(function (a) {
+            a.setAttribute('target', '_blank');
+            a.setAttribute('rel', 'noopener');
+          });
+          </script>
 # Folien für Workshop 2 der Gruppe airetreat-01, Mittwoch, 2. Dezember 2026,
 # 09:30 bis 11:30 Uhr, Zoom. Geschrieben am 24. November 2026 aus
 # workshop-2-outline.md. Aufbau wie Workshop 1 (Ich bin dran, Wir sind dran,
@@ -62,8 +71,9 @@ Wir zeichnen auf.
 |-------|-------------------------------------------------|
 | 09:40 | Review zu zweit: lesen, kommentieren, mergen    |
 | 10:05 | Ein Konflikt, und wie man ihn löst              |
-| 10:10 | Pause                                           |
-| 10:20 | Dein eigenes Projekt kommt auf GitHub           |
+| 10:10 | Dein eigenes Projekt: worauf du achtest         |
+| 10:15 | Pause                                           |
+| 10:25 | Dein eigenes Projekt kommt auf GitHub           |
 | 10:50 | Aufgaben und Projekte                           |
 | 11:05 | Wie es weitergeht                               |
 | 11:15 | Eure Rückmeldung zum Kurs                       |
@@ -256,14 +266,6 @@ Niemand klickt mit. Ein Konflikt ist kein Fehler, er ist eine Frage an dich.
 10:05, 5 Minuten für diese Folie und die Demo. Erst die vier Punkte vorlesen, dann im Browser machen. Die Zeichen im Editor nennen: Zwischen den Markierungen stehen beide Fassungen, ich lösche, was nicht bleibt, und die Markierungen dazu. TODO: vorher durchspielen.
 :::
 
-## Pause
-
-{{< countdown "10:00" >}}
-
-::: hand
-Danach kommt dein eigenes Projekt auf GitHub. Leg den Ordner bereit.
-:::
-
 # Dein eigenes Projekt {background-color="#1e5a46"}
 
 ## Dein Konto oder eine Organisation
@@ -271,7 +273,7 @@ Danach kommt dein eigenes Projekt auf GitHub. Leg den Ordner bereit.
 ![](bilder/zeichnung-ort.png){width="78%" fig-alt="Zeichnung: Ein Repository liegt entweder im eigenen Konto oder in einer Organisation, in der mehrere Personen arbeiten."}
 
 ::: {.notes}
-10:20. Du entscheidest, wo dein Projekt liegt. Allein: im eigenen Konto. Mit anderen: in einer eigenen Organisation. In der Organisation gitklar lesen alle aus dem Kurs mit, dort gehört es nicht hin. 5 Minuten für diese und die drei nächsten Folien.
+10:10. Du entscheidest, wo dein Projekt liegt. Allein: im eigenen Konto. Mit anderen: in einer eigenen Organisation. In der Organisation gitklar lesen alle aus dem Kurs mit, dort gehört es nicht hin. 5 Minuten für diese und die drei nächsten Folien, dann die Pause.
 :::
 
 ## Drei Fragen an deinen Ordner {.smaller}
@@ -345,6 +347,18 @@ Git bewahrt jede Fassung von jeder Datei auf, auch von Word und Excel. Zeile fü
 Die Frage kam aus der Gruppe: Mein Projekt besteht nicht aus Textdateien, funktioniert das Nachverfolgen dann wie beim Rezept? Git vergleicht, was gespeichert ist. Links: Bei Text (`.md`, `.csv`, `.txt`, Code) zeigt GitHub Desktop im Reiter Changes jede geänderte Zeile, rot die alte, grün die neue. Darum war das Rezept eine Markdown-Datei und eine CSV-Datei. Rechts: Bei Word, Excel, PowerPoint und PDF zeigt GitHub Desktop, dass sich die Datei geändert hat, den Inhalt zeigt es nicht. Bei Bildern stehen altes und neues Bild nebeneinander. Solche Dateien dürfen ins Repository: Jede Fassung bleibt erhalten, und du kannst zu jeder zurück. Was fehlt, ist der lesbare Vergleich. Dafür schreibst du in die Commit-Nachricht, was sich geändert hat. Die Zeichnung kann ein echtes Bildschirmfoto aus GitHub Desktop ersetzen, beide Fälle nebeneinander, als Datei `bilder/formate-github-desktop.png`.
 :::
 
+## Pause
+
+{{< countdown "10:00" >}}
+
+::: hand
+Danach bringe ich einen Ordner auf GitHub, und dann seid ihr dran. Leg deinen Ordner bereit.
+:::
+
+::: {.notes}
+10:15, 10 Minuten. Rückkehr um 10:25.
+:::
+
 ## Was ich gleich mache {.smaller}
 
 [Ich bin dran]{.dran .ich}
@@ -368,22 +382,27 @@ Lehn dich zurück und schau zu. Zuerst die Liste, dann die Schritte am Bildschir
 
 [Ich bin dran]{.dran .ich}
 
-Mein Ordner `ferienplanung`:
+Mein Ordner `ferienplanung`, bisher ohne Versionskontrolle:
 
 -   zwei Textdateien
--   eine Datei `.DS_Store`
 -   eine Datei `passwort.txt`
+-   eine Datei `.DS_Store`
+-   ein Ordner `fotos`
 
 ::: aufgabe
 Frage an euch: **Was davon gehört nicht auf GitHub?**
 :::
 
 ::: {.fragment}
-`passwort.txt` und `.DS_Store` ignoriere ich im Reiter **Changes** mit einem Rechtsklick. Git schreibt sie in die Datei `.gitignore`.
+`passwort.txt` und `.DS_Store`: Rechtsklick im Reiter **Changes**. Den Ordner `fotos` trage ich selbst in die Datei `.gitignore` ein, als Zeile `fotos/`.
+:::
+
+::: {.fragment}
+Dateien mit einem Punkt am Anfang zeigt der Mac mit **Cmd + Shift + Punkt**. Im Explorer von Windows sind sie ohne Tastenkürzel sichtbar.
 :::
 
 ::: {.notes}
-Der zweite Durchgang, als rainbow-train. Die drei Fragen im Finder stellen. Repository ferienplanung anlegen: Owner ist das eigene Konto, Private, Add README. Klonen nach gitrepos/gh-rainbow-train/. Die drei Dateien in den geklonten Ordner kopieren. In Changes: Rechtsklick auf passwort.txt und .DS_Store, Ignore File (Add to .gitignore). Die Datei .gitignore erscheint in der Liste. Summary «Projektdateien hinzugefügt», Commit to main, Push origin. Auf GitHub zeigen: passwort.txt ist nicht da. Der Übungsordner für alle ohne eigenes Projekt enthält dieselben drei Dateien wie diese Demo: `reiseplan.md`, `packliste.csv` und `passwort.txt`.
+Der zweite Durchgang, als rainbow-train. Im Finder zuerst «Dokumente/privat» zeigen: steuern, schule, wohnung, ferienplanung. So sehen Ordner aus, die noch nicht unter Versionskontrolle stehen. Dann in ferienplanung die drei Fragen stellen. Mit Cmd, Shift, Punkt die versteckten Dateien zeigen. Repository ferienplanung anlegen: Owner ist das eigene Konto, Private, Add README. Klonen nach gitrepos/gh-rainbow-train/. Alles aus ferienplanung in den geklonten Ordner kopieren, auch den Ordner fotos. In Changes: Rechtsklick auf passwort.txt, Ignore File (Add to .gitignore), dasselbe für .DS_Store. Die Datei .gitignore erscheint in der Liste. Dann .gitignore in Sublime Text öffnen, die Zeile `fotos/` ergänzen, speichern. Zurück in GitHub Desktop: Die drei Fotos sind aus der Liste verschwunden. Fotos sind grosse Dateien und zeigen oft Menschen, beides gehört selten auf GitHub. Summary «Projektdateien hinzugefügt», Commit to main, Push origin. Auf GitHub zeigen: passwort.txt und fotos sind nicht da. Der Übungsordner für alle ohne eigenes Projekt enthält dasselbe wie diese Demo: `reiseplan.md`, `packliste.csv`, `passwort.txt` und den Ordner `fotos`.
 :::
 
 ## Dein Projekt kommt auf GitHub {.smaller}
@@ -412,7 +431,7 @@ Du möchtest Unterstützung an deinem Projekt? Lade mich ein: `larnsce` unter **
 {{< countdown "15:00" >}}
 
 ::: {.notes}
-10:35, 15 Minuten, bis 10:50. Wer kein Projekt hat, arbeitet mit dem Übungsordner: Den Link zu `uebung-projekt.zip` stelle ich in den Zoom-Chat, bevor die Räume öffnen. Herunterladen, entpacken, nach «Dokumente» verschieben, dann dieselben Schritte wie alle. Auf Windows entsteht beim Entpacken oft ein Ordner im Ordner (`uebung-projekt/uebung-projekt`), der innere ist der richtige. Im Ordner liegt mit Absicht eine Datei `passwort.txt`: Wer den Ordner prüft, findet sie und lässt sie aus dem Commit. Niemand muss den Bildschirm teilen. Die Räume werden nicht aufgezeichnet. Bei 10:47 als Nachricht an alle Räume: noch drei Minuten. Wer nicht fertig wird, macht mit der Seite weiter. Die Einladung am Ende der Folie laut sagen: Wer Unterstützung möchte, lädt larnsce als Collaborator ein, und ich melde mich im Repository. Schlusssatz nach der Rückkehr: Ab jetzt ist der geklonte Ordner dein Projekt. Der alte bekommt die Endung «alt».
+10:35, 15 Minuten, bis 10:50. Wer kein Projekt hat, arbeitet mit dem Übungsordner: Den Link zu `uebung-projekt.zip` stelle ich in den Zoom-Chat, bevor die Räume öffnen. Herunterladen, entpacken, nach «Dokumente» verschieben, dann dieselben Schritte wie alle. Auf Windows entsteht beim Entpacken oft ein Ordner im Ordner (`uebung-projekt/uebung-projekt`), der innere ist der richtige. Im Ordner liegen mit Absicht eine Datei `passwort.txt` und ein Ordner `fotos`: Wer den Ordner prüft, findet beides und lässt es aus dem Commit. Niemand muss den Bildschirm teilen. Die Räume werden nicht aufgezeichnet. Bei 10:47 als Nachricht an alle Räume: noch drei Minuten. Wer nicht fertig wird, macht mit der Seite weiter. Die Einladung am Ende der Folie laut sagen: Wer Unterstützung möchte, lädt larnsce als Collaborator ein, und ich melde mich im Repository. Schlusssatz nach der Rückkehr: Ab jetzt ist der geklonte Ordner dein Projekt. Der alte bekommt die Endung «alt».
 :::
 
 # Aufgaben und Projekte {background-color="#1e5a46"}
@@ -447,7 +466,7 @@ Du möchtest Unterstützung an deinem Projekt? Lade mich ein: `larnsce` unter **
 ![](bilder/zeichnung-openwashdata.svg){width="62%" fig-alt="Zeichnung: In der Organisation openwashdata liegen zwei Repositorys. Das Repository data enthält Issues und keine Dateien. Das Repository guluswm enthält Dateien und eigene Issues. Darunter das Board Dataset pipeline mit den Spalten Idea, Contacted, In work, In review und Published. Ein Pfeil führt von data zum Board, daneben steht Issues als Karten. Ein gestrichelter Pfeil führt von guluswm zum Board, daneben steht können dazukommen."}
 
 ::: {.notes}
-Dasselbe an meinem Projekt openwashdata, einer Organisation auf GitHub. Das Repository `data` enthält keine Dateien, es ist die Liste der Ideen: ein Issue pro Datensatz, den wir veröffentlichen könnten. Das Repository `guluswm` ist eine eigene Einheit: ein Datenpaket zu einer Abfallstudie in Gulu, Uganda, mit eigenen Dateien und eigenen Issues, zum Beispiel aus der Durchsicht des Pakets. Das Board «Dataset pipeline» gehört der Organisation und keinem einzelnen Repository. Es zeigt Issues als Karten in Spalten, von Idea bis Published. Heute liegen dort die Issues aus `data`, Issues aus anderen Repositorys können dazukommen. So sehe ich über mehrere Projekte hinweg, was wo steht. Auf der nächsten Folie zeige ich es am Bildschirm.
+Dasselbe an meinem Projekt openwashdata, einer Organisation auf GitHub. Das Repository `data` enthält keine Dateien, es ist die Liste der Ideen: ein Issue pro Datensatz, den wir veröffentlichen könnten. Das Repository `guluswm` ist eine eigene Einheit: ein Datenpaket zu einer Abfallstudie in Gulu, Uganda, mit eigenen Dateien und eigenen Issues, zum Beispiel aus der Durchsicht des Pakets. Das Board «Dataset pipeline» gehört der Organisation und keinem einzelnen Repository. Es zeigt Issues als Karten in Spalten, von Idea bis Published. Heute liegen dort die Issues aus `data` und eine Karte für das fertige Paket `guluswm`. Issues aus anderen Repositorys können dazukommen. So sehe ich über mehrere Projekte hinweg, was wo steht. Auf der nächsten Folie zeige ich es am Bildschirm.
 :::
 
 ## Issues, Labels und ein Board {.smaller}
@@ -461,12 +480,12 @@ Ich zeige openwashdata am Bildschirm.
 -   **Board:** dieselben Issues in Spalten, von «offen» bis «erledigt»
 
 ::: {.notes}
-10:55, 5 Minuten für die Demo und die nächste Folie. Die Issues in <https://github.com/openwashdata/data/issues>, ein Datensatz pro Issue. Dann ein Blick in <https://github.com/openwashdata/guluswm/issues>: eigene Issues am eigenen Repository. Das Board «Dataset pipeline»: <https://github.com/orgs/openwashdata/projects/3>, Ansicht Pipeline (Spalten Idea, Contacted, In work, In review, Published), dann Ansicht All datasets (Tabelle). Eine Karte in eine andere Spalte ziehen. Das Board ist privat, die Gruppe sieht es auf meinem Bildschirm.
+10:55, 5 Minuten für die Demo und die nächste Folie. Die Issues in <https://github.com/openwashdata/data/issues>, ein Datensatz pro Issue. Dann ein Blick in <https://github.com/openwashdata/guluswm/issues>: eigene Issues am eigenen Repository. Das Board «Dataset pipeline»: <https://github.com/orgs/openwashdata/projects/3>, Ansicht Pipeline (Spalten Idea, Contacted, In work, In review, Published), dann Ansicht All datasets (Tabelle). Eine Karte in eine andere Spalte ziehen. Das Board ist öffentlich. In der Spalte Published liegt die Karte zu guluswm: von dort das fertige Paket zeigen, das Repository <https://github.com/openwashdata/guluswm> mit dem Release 1.0.0 und die Website <https://openwashdata.github.io/guluswm/>.
 :::
 
 ## Vier Beispiele zum Anschauen {.smaller}
 
--   **[openwashdata](https://github.com/openwashdata/data/issues):** Datensätze als Issues. Das Board ist privat, du hast es auf meinem Bildschirm gesehen.
+-   **[openwashdata](https://github.com/orgs/openwashdata/projects/3):** das Board «Dataset pipeline», dazu die [Datensätze als Issues](https://github.com/openwashdata/data/issues) und ein fertiges Paket, [guluswm](https://openwashdata.github.io/guluswm/)
 -   **[The Turing Way](https://github.com/orgs/the-turing-way/projects/12):** das Board der Arbeitsgruppe für Community Management
 -   **[activist.org](https://github.com/orgs/activist-org/projects/1):** das Board eines Projekts mit vielen Freiwilligen
 -   **[ggplot2](https://github.com/tidyverse/ggplot2/issues):** ein klassisches Code-Projekt mit Issues, [Labels](https://github.com/tidyverse/ggplot2/labels) und [Milestones](https://github.com/tidyverse/ggplot2/milestones), ohne Board
@@ -519,7 +538,7 @@ workshop/workshop-2.qmd im Repository gitklar/website.
 
 ## Der Commit hält fest, wer was geschrieben hat {.smaller}
 
-Ein Beispiel: mein Vortrag «Git for Scientists» vom 22. September 2026.
+Ein Beispiel aus meiner Arbeit in der Wissenschaft: mein Vortrag «Git for Scientists» vom 22. September 2026. Dort wird gerade viel darüber gesprochen, wie man den Einsatz von KI deklariert. Mit Git liegen die Belege schon vor.
 
 ::::: {.columns}
 ::: {.column width="33%"}
@@ -543,14 +562,14 @@ Was ich dem Agenten geschrieben habe, liegt im Ordner `prompts`, Wort für Wort.
 
 18 Commits an einem Tag: 6 von mir allein, 12 mit dem Agenten.
 
-[Die Folien](https://ghe-open.ch/slides/dsn-agentsforsci.html) · [Die Geschichte der Datei](https://github.com/Global-Health-Engineering/website/commits/main/slides/dsn-agentsforsci.qmd) · [Die Prompts](https://github.com/Global-Health-Engineering/website/tree/main/prompts) · [Die Erklärung zur KI-Nutzung](https://ghe-open.ch/slides/dsn-agentsforsci-ai-declaration.html)
+[Die Folien](https://ghe-open.ch/slides/dsn-agentsforsci.html#/declaration-of-ai-use) · [Die Geschichte der Datei](https://github.com/Global-Health-Engineering/website/commits/main/slides/dsn-agentsforsci.qmd) · [Die Prompts](https://github.com/Global-Health-Engineering/website/tree/main/prompts) · [Die Erklärung zur KI-Nutzung](https://ghe-open.ch/slides/dsn-agentsforsci-ai-declaration.html)
 
 ::: hand
 Ein Skill legt die Prompts bei jedem Commit automatisch ab.
 :::
 
 ::: {.notes}
-Das zweite Bild der Zeichnung an einem echten Fall: mein Vortrag vor dem Data Stewardship Network der ETH Zürich am 22. September 2026, «Git for Scientists, so that we can still prove what is human». Die Folien sind englisch, das Repository ist öffentlich. 1: Am Morgen des 21. September habe ich die Gliederung in meinen Worten geschrieben und committet, 147 Zeilen, ohne Agent. 2: Der Agent hat daraus die Folien gebaut. Sein erster Commit: 258 Zeilen neu, 62 entfernt. Er trägt die Zeile «Assisted-by: Claude» und das Modell. Danach wechseln sich meine Commits und die des Agenten ab, 18 an diesem Tag. 3: Zu jedem Commit des Agenten liegen meine Prompts als Dateien im Ordner `prompts`, mit Uhrzeit und Modell. Der vierte Link: Aus diesen Spuren hat der Agent eine Erklärung zur KI-Nutzung geschrieben, die ich gelesen und veröffentlicht habe. Der Punkt: Eine Geschichte zeigt, was von mir ist und was der Agent geschrieben hat. Das brauchst du, wenn du gegenüber einer Kundin, einem Team oder in einer Publikation sagen willst, wo KI mitgearbeitet hat. Der Agent übernimmt die Handgriffe: Commits, Branches, Pull requests. Du hast jeden davon einmal von Hand gemacht und weisst darum, was er tut. Zum Hinweis im Kasten: Ein Skill für Commits ist eine Anleitung, der der Agent bei jedem Commit folgt. Wo die Prompts liegen, entscheidest du einmal pro Projekt: auf deinem Laptop, auf GitHub in einem privaten Repository oder öffentlich. Das richten wir in gitklar nicht ein, es ist ein Thema der Workshops zur Arbeit mit KI-Agenten im nächsten Abschnitt.
+Das zweite Bild der Zeichnung an einem echten Fall: mein Vortrag vor dem Data Stewardship Network der ETH Zürich am 22. September 2026, «Git for Scientists, so that we can still prove what is human». Die Folien sind englisch, das Repository ist öffentlich. Der Fall kommt aus der Wissenschaft: Dort kann es bald Pflicht werden, den Einsatz von KI zu deklarieren, und die offene Frage ist, wie. Wer mit Git arbeitet, hat die Antwort als Nebenprodukt: Die Geschichte des Repositorys zeigt es. 1: Am Morgen des 21. September habe ich die Gliederung in meinen Worten geschrieben und committet, 147 Zeilen, ohne Agent. 2: Der Agent hat daraus die Folien gebaut. Sein erster Commit: 258 Zeilen neu, 62 entfernt. Er trägt die Zeile «Assisted-by: Claude» und das Modell. Danach wechseln sich meine Commits und die des Agenten ab, 18 an diesem Tag. 3: Zu jedem Commit des Agenten liegen meine Prompts als Dateien im Ordner `prompts`, mit Uhrzeit und Modell. Der vierte Link: Aus diesen Spuren hat der Agent eine Erklärung zur KI-Nutzung geschrieben, die ich gelesen und veröffentlicht habe. Der Punkt: Eine Geschichte zeigt, was von mir ist und was der Agent geschrieben hat. Das brauchst du, wenn du gegenüber einer Kundin, einem Team oder in einer Publikation sagen willst, wo KI mitgearbeitet hat. Der Agent übernimmt die Handgriffe: Commits, Branches, Pull requests. Du hast jeden davon einmal von Hand gemacht und weisst darum, was er tut. Zum Hinweis im Kasten: Ein Skill für Commits ist eine Anleitung, der der Agent bei jedem Commit folgt. Wo die Prompts liegen, entscheidest du einmal pro Projekt: auf deinem Laptop, auf GitHub in einem privaten Repository oder öffentlich. Das richten wir in gitklar nicht ein, es ist ein Thema der Workshops zur Arbeit mit KI-Agenten im nächsten Abschnitt.
 :::
 
 # Wie es weitergeht {background-color="#1e5a46"}
