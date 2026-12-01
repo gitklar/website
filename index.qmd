@@ -34,6 +34,8 @@ Im Workshop 2 kommt ausserdem dein eigenes Projekt auf GitHub. Was du dafür ber
 
 Die Folien zum Workshop 1: [Vom eigenen Rezept zum Pull request](workshop/workshop-1.qmd).
 
+Die Folien zum Workshop 2: [Vom Rezept zum eigenen Projekt](workshop/workshop-2.qmd). Die Schritte für die Übungen stehen auf den Seiten [Review zu zweit](review-zu-zweit.qmd) und [Dein eigenes Projekt vorbereiten](eigenes-projekt.qmd#im-workshop).
+
 [Zur Vorbereitung](vorbereitung/index.qmd){.btn .btn-primary}
 
 :::
