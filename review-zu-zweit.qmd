@@ -1,13 +1,13 @@
 ---
 title: "Review zu zweit"
-subtitle: "Die Schritte aus dem Workshop 2. Etwa 20 Minuten"
+subtitle: "Die Schritte aus dem Workshop 2. Etwa 15 Minuten"
 ---
 
 <!-- Geschrieben am 1. Dezember 2026 aus der Folie «Review zu zweit» von Workshop 2. Noch ohne Screenshots. zu prüfen: die Schritte mit zwei Testkonten durchspielen, vor allem die Namen der Knöpfe im Reiter Files changed. -->
 
 Diese Seite ist die Anleitung für die Übung im Workshop 2. Du liest den {{< gl "Pull request" >}} einer anderen Person im gitklar-Kochbuch, schreibst einen Kommentar, antwortest auf den Kommentar an deinem eigenen Rezept und mergst am Ende den Pull request der anderen Person. Das Lesen durch eine zweite Person heisst {{< gl Review >}}.
 
-- **Im Workshop 2:** Ihr arbeitet zu zweit in einem Breakout-Raum, 20 Minuten. Jede Person liest den Pull request der anderen, beide zur selben Zeit am eigenen Laptop. Eine Person kann den Bildschirm teilen.
+- **Im Workshop 2:** Ihr arbeitet zu zweit in einem Breakout-Raum, 15 Minuten. Jede Person liest den Pull request der anderen, beide zur selben Zeit am eigenen Laptop. Eine Person kann den Bildschirm teilen.
 - **Kein offener Pull request?** Dann kommst du als zweite Person für das Review zu einem Paar: Du liest mit und schreibst einen Kommentar, das sind die Schritte 1, 3 und 4.
 
 ## Bevor du anfängst
