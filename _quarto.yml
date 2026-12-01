@@ -86,6 +86,10 @@ website:
             - ki-werkzeuge.qmd
             - glossar.qmd
             - begriffe.qmd
+        - section: "Zum Üben"
+          contents:
+            - text: "Zwei Spiele im Browser"
+              href: https://gitklar.ch/spiel/
   page-footer:
     left: "gitklar von bitz. Lars Schöbitz GmbH, Zürich. Kontakt: lars@lse.de"
     right: "[Quellcode](https://github.com/gitklar/website)"
