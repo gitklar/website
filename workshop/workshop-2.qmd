@@ -260,7 +260,7 @@ Niemand klickt mit. Ein Konflikt ist kein Fehler, er ist eine Frage an dich.
 :::
 
 ::: {.notes}
-10:05, 5 Minuten für diese Folie und die Demo. Erst die vier Punkte vorlesen, dann im Browser machen. Die Zeichen im Editor nennen: Zwischen den Markierungen stehen beide Fassungen, ich lösche, was nicht bleibt, und die Markierungen dazu. Den Konflikt löse ich als rainbow-train, den Merge danach mache ich als larnsce: Auch ich merge nicht den eigenen Pull request.
+10:05, 5 Minuten für diese Folie und die Demo. Erst die vier Punkte vorlesen, dann im Browser machen. Die Zeichen im Editor nennen: Zwischen den Markierungen stehen beide Fassungen, ich lösche, was nicht bleibt, und die Markierungen dazu. Die Reihenfolge: Als rainbow-train merge ich den Pull request 26 von larnsce (Pancakes). Dann öffne ich als rainbow-train den eigenen Pull request 27 (Pancakes mit Apfelmus), er zeigt den Konflikt, und ich löse ihn dort: Es bleibt «Pancakes mit Apfelmus», so heisst das Rezept. Den Merge von 27 mache ich als larnsce in Firefox. So mergt niemand den eigenen Pull request.
 :::
 
 # Dein eigenes Projekt {background-color="#1e5a46"}
