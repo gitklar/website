@@ -337,7 +337,7 @@ Frage an euch: **Was davon gehört nicht auf GitHub?**
 :::
 
 ::: {.notes}
-Der zweite Durchgang, als rainbow-train. Die drei Fragen im Finder stellen. Repository ferienplanung anlegen: Owner ist das eigene Konto, Private, Add README. Klonen nach gitrepos/gh-rainbow-train/. Dateien kopieren, ohne .git. In Changes: Rechtsklick auf passwort.txt und .DS_Store, Ignore File (Add to .gitignore). Die Datei .gitignore erscheint in der Liste. Summary «Projektdateien hinzugefügt», Commit to main, Push origin. Auf GitHub zeigen: passwort.txt ist nicht da. Der Übungsordner für alle ohne eigenes Projekt enthält dieselben drei Dateien wie diese Demo: `reiseplan.md`, `packliste.csv` und `passwort.txt`.
+Der zweite Durchgang, als rainbow-train. Die drei Fragen im Finder stellen. Repository ferienplanung anlegen: Owner ist das eigene Konto, Private, Add README. Klonen nach gitrepos/gh-rainbow-train/. Die drei Dateien in den geklonten Ordner kopieren. In Changes: Rechtsklick auf passwort.txt und .DS_Store, Ignore File (Add to .gitignore). Die Datei .gitignore erscheint in der Liste. Summary «Projektdateien hinzugefügt», Commit to main, Push origin. Auf GitHub zeigen: passwort.txt ist nicht da. Der Übungsordner für alle ohne eigenes Projekt enthält dieselben drei Dateien wie diese Demo: `reiseplan.md`, `packliste.csv` und `passwort.txt`.
 :::
 
 ## Dein Projekt kommt auf GitHub {.smaller}
