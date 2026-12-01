@@ -194,13 +194,13 @@ Eine zweite Person liest mit: lesen, kommentieren, mit einem Commit antworten, m
 Lehn dich zurück und schau zu. Ich zeige einen offenen Pull request im Kochbuch.
 :::
 
-1.  Den Pull request öffnen, Reiter **Files changed** lesen
-2.  Einen Kommentar auf eine Zeile schreiben
-3.  Als rainbow-train antworten
+1.  rainbow-train hat einen Pull request geöffnet und mich unter **Reviewers** eingetragen
+2.  Ich lese im Reiter **Files changed** und schreibe einen Kommentar auf eine Zeile
+3.  **Review changes**, **Approve**, **Submit review**
 4.  **Merge pull request**, **Confirm merge**
 
 ::: {.notes}
-3 Minuten. Der Pull request ist ein neuer von rainbow-train (eine Zeile mehr im eigenen Rezept), er ist angelegt (Nummer 25), Titel beginnt mit «Demo». Zuerst sagen, was passiert (die vier Punkte), dann machen. Zwei Browser: larnsce liest und kommentiert, rainbow-train antwortet, larnsce mergt.
+3 Minuten. Zuerst sagen, was passiert (die vier Punkte), dann machen. Start im Browser von rainbow-train: der Pull request Nummer 25, «Demo Review: Pancakes mit Zimt», eine Zeile mehr im eigenen Rezept, rechts unter Reviewers steht larnsce. Dann in Firefox zu larnsce wechseln und dort das Review machen: Files changed lesen, einen Kommentar auf die neue Zeile, Review changes, Approve, Submit review. Zum Schluss Merge pull request und Confirm merge. Das sind dieselben Schritte wie gleich in der Übung.
 :::
 
 ## Review zu zweit {.smaller}
