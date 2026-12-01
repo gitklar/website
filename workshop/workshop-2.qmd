@@ -89,16 +89,90 @@ Bis 09:40, 3 Minuten für diese Folie. Das Bild zeigen, die drei Markierungen ne
 
 # Review und Merge {background-color="#1e5a46"}
 
-## Eine zweite Person liest mit
+<!--
+Die Geschichte von Kim und Robin aus Workshop 1, noch einmal ganz: die 16
+Standbilder bilder/block-*.png auf vier Folien ohne Titel, damit die Bilder
+grösser stehen. Ein Klick pro Bild.
+-->
 
-![](bilder/block-c-16.png){width="50%" fig-alt="Der Pull request ist gemergt. Auf main liegt ein Merge-Commit, der Kims drei Commits übernimmt. Unter Kims neuestem Commit steht Pull request: gemergt."}
+## {.geschichte}
+
+::: {.r-stack}
+![](bilder/block-a-01.png){fig-alt="Drei Kästen: Robins Laptop und Kims Laptop sind leer und gestrichelt, mit den Worten noch keine Kopie. Im Kasten GitHub liegt ein Commit. Unter den Laptops steht lokal, unter GitHub steht remote. Darunter der Commit-Graph mit dem ersten Commit auf main."}
+
+![](bilder/block-a-02.png){.fragment .fade-in fig-alt="Von GitHub zeigt je ein Pfeil mit dem Wort clone zu Robins Laptop und zu Kims Laptop. Alle drei Kästen enthalten jetzt denselben Commit."}
+:::
 
 ::: legende
-Lesen, kommentieren, mit einem Commit antworten, mergen.
+Die Geschichte von Kim und Robin aus Workshop 1. Ein Repository, drei Orte: klonen.
 :::
 
 ::: {.notes}
-09:40. Das Bild aus Workshop 1, das letzte der Geschichte von Kim und Robin. Vier Stichworte, mehr nicht: lesen, kommentieren, mit einem Commit antworten, mergen. Eure Pull requests sind seit dem 17. November offen. Heute liest sie eine zweite Person.
+09:40, 2 Minuten für diese und die drei nächsten Folien. Die Geschichte von Kim und Robin aus Workshop 1 im Schnelldurchlauf: 16 Bilder auf vier Folien, ein Klick pro Bild, ein Satz pro Folie und nicht pro Bild. Diese Folie, 1 Klick: Das Repository liegt auf GitHub, Kim und Robin klonen es auf ihre Laptops.
+:::
+
+## {.geschichte}
+
+::: {.r-stack}
+![](bilder/block-b-03.png){fig-alt="Kim hat den Branch pancakes angelegt. Im Graphen steht neben main die Spalte pancakes, noch ohne eigenen Commit."}
+
+![](bilder/block-b-04.png){.fragment .fade-in fig-alt="Ein erster Commit auf dem Branch pancakes, gestrichelt gezeichnet. Er liegt nur im Kasten Kims Laptop."}
+
+![](bilder/block-b-05.png){.fragment .fade-in fig-alt="Ein zweiter Commit auf dem Branch pancakes, Mengen für vier Personen, ebenfalls gestrichelt und nur auf Kims Laptop."}
+
+![](bilder/block-b-06.png){.fragment .fade-in fig-alt="Ein Pfeil mit dem Wort push zeigt von Kims Laptop zu GitHub. Die zwei Commits des Branches sind jetzt durchgezogen und liegen auch auf GitHub."}
+
+![](bilder/block-b-07.png){.fragment .fade-in fig-alt="Kim hat einen Pull request geöffnet. Unter dem neuesten Commit des Branches pancakes steht Pull request: offen. Der Graph ist sonst unverändert."}
+:::
+
+::: legende
+Kim: Branch, zwei Commits, Push, Pull request.
+:::
+
+::: {.notes}
+4 Klicks. Kim legt einen Branch an, macht zwei Commits, pusht und öffnet einen Pull request. Das habt ihr am 17. November mit eurem Rezept gemacht.
+:::
+
+## {.geschichte}
+
+::: {.r-stack}
+![](bilder/block-b-08.png){fig-alt="Robin hat links den eigenen Branch salat angelegt, noch ohne eigenen Commit."}
+
+![](bilder/block-b-09.png){.fragment .fade-in fig-alt="Robins erster Commit, Salat-Rezept, gestrichelt und nur auf Robins Laptop."}
+
+![](bilder/block-b-10.png){.fragment .fade-in fig-alt="Robins zweiter Commit, Dressing ergänzt, ebenfalls nur auf Robins Laptop."}
+
+![](bilder/block-b-11.png){.fragment .fade-in fig-alt="Ein Pfeil mit dem Wort push zeigt von Robins Laptop zu GitHub. Robins zwei Commits liegen jetzt auch auf GitHub."}
+
+![](bilder/block-b-12.png){.fragment .fade-in fig-alt="Robin hat einen eigenen Pull request geöffnet. Unter den neuesten Commits beider Branches steht Pull request: offen. Auf Robins Laptop fehlen Kims Commits, auf Kims Laptop fehlen Robins Commits. Auf GitHub liegen alle."}
+:::
+
+::: legende
+Robin zur selben Zeit: eigener Branch, eigener Pull request.
+:::
+
+::: {.notes}
+4 Klicks. Robin arbeitet zur selben Zeit auf einem eigenen Branch. Auf GitHub liegen beide Pull requests, auf den Laptops fehlen die Commits der anderen Person.
+:::
+
+## {.geschichte}
+
+::: {.r-stack}
+![](bilder/block-c-13.png){fig-alt="Robin hat Kims Pull request gelesen und einen Kommentar geschrieben. Unter Kims neuestem Commit steht Pull request: Kommentar."}
+
+![](bilder/block-c-14.png){.fragment .fade-in fig-alt="Kim hat mit einem weiteren Commit geantwortet, Backzeit ergänzt. Er ist gestrichelt und liegt nur auf Kims Laptop."}
+
+![](bilder/block-c-15.png){.fragment .fade-in fig-alt="Kim hat gepusht. Der Commit Backzeit ergänzt liegt jetzt auch auf GitHub und gehört zum offenen Pull request."}
+
+![](bilder/block-c-16.png){.fragment .fade-in fig-alt="Der Pull request ist gemergt. Auf main liegt ein Merge-Commit, der Kims drei Commits übernimmt. Unter Kims neuestem Commit steht Pull request: gemergt. Der Merge-Commit liegt nur auf GitHub."}
+:::
+
+::: legende
+Eine zweite Person liest mit: lesen, kommentieren, mit einem Commit antworten, mergen.
+:::
+
+::: {.notes}
+3 Klicks. Robin liest Kims Pull request. Vier Stichworte, mehr nicht: lesen, kommentieren, mit einem Commit antworten, mergen. Eure Pull requests sind seit dem 17. November offen. Heute liest sie eine zweite Person.
 :::
 
 ## Ein Pull request wird gemergt {.smaller}
@@ -278,7 +352,7 @@ Die Schritte stehen auch auf der Seite [gitklar.ch/airetreat-01/eigenes-projekt.
 :::
 
 ::: aufgabe
-Zu zweit im selben Breakout-Raum wie vorhin, 15 Minuten. Jede Person arbeitet am eigenen Ordner, die andere hilft.
+Zu zweit im selben Breakout-Raum wie vorhin, 15 Minuten. Jede Person arbeitet am eigenen Ordner, die andere hilft. **Kein Ordner vorbereitet?** Leg den Ordner `uebung-projekt` mit zwei Textdateien an.
 
 1.  Auf GitHub: **New repository**. Owner ist dein Konto, **Private**, **Add README** an.
 2.  In GitHub Desktop: **File**, **Clone Repository**, nach `gitrepos/gh-dein-benutzername/`.
@@ -358,7 +432,46 @@ Geschafft? Schreib den Titel deines Issues in den Chat.
 :::
 
 ::: {.notes}
-11:05, 5 Minuten für diese und die nächste Folie. Erstes Bild: Jeder Commit ist ein Punkt in der Geschichte deines Projekts. Zweites Bild: Arbeitet ein Agent in deinem Ordner, macht er Commits wie du. Am Commit siehst du, was er geändert hat, und kannst es prüfen oder zurücknehmen.
+11:05, 5 Minuten für diese und die zwei nächsten Folien. Erstes Bild: Jeder Commit ist ein Punkt in der Geschichte deines Projekts. Zweites Bild: Arbeitet ein Agent in deinem Ordner, macht er Commits wie du. Am Commit siehst du, was er geändert hat, und kannst es prüfen oder zurücknehmen.
+:::
+
+<!--
+Inhalt aus meinem Vortrag am EnhanceR Symposium (Folien «Agents for Scientists»
+und «One case: this deck»), für diese Gruppe neu geschrieben. Die Zahlen und
+die Commits stammen aus dem Repository des Vortrags:
+https://github.com/Global-Health-Engineering/talk-enhancer
+-->
+
+## Der Commit hält fest, wer was geschrieben hat {.smaller}
+
+Ein Beispiel: die Folien für einen Vortrag von mir.
+
+::::: {.columns}
+::: {.column width="33%"}
+**1. Meine Worte**
+
+Der Vortrag als Text, in meinen Worten. Mein Commit.
+:::
+
+::: {.column width="33%"}
+**2. Der Commit des Agenten**
+
+«Bau die Folien aus dem Text.» Im Commit steht die Zeile `Co-Authored-By: Claude`.
+:::
+
+::: {.column width="33%"}
+**3. Die Änderung**
+
+419 Zeilen neu, 76 entfernt, in 7 Dateien. Jede kann ich lesen und zurücknehmen.
+:::
+:::::
+
+::: hand
+Auch der Prompt kann mit jedem Commit abgelegt werden, automatisch, in einem Ordner `prompts`.
+:::
+
+::: {.notes}
+Das zweite Bild der Zeichnung an einem echten Fall. Der Agent übernimmt die Handgriffe: Commits, Branches, Pull requests. Du hast jeden davon einmal von Hand gemacht und weisst darum, was er tut. Du liest weiter, was sich geändert hat, und du liest den Pull request. 1: Ich habe den Vortrag als Text in meinen Worten geschrieben und committet. 2: Der Agent hat daraus die Folien gebaut. Sein Commit trägt die Zeile «Co-Authored-By: Claude». 3: 419 Zeilen neu, 76 entfernt, in 7 Dateien. Jede kann ich lesen und zurücknehmen. Der Punkt: Eine Geschichte zeigt, was von mir ist und was der Agent geschrieben hat. Das brauchst du, wenn du gegenüber einer Kundin, einem Team oder in einer Publikation sagen willst, wo KI mitgearbeitet hat. Zum Hinweis: Der Commit zeigt die Änderung, den Prompt dazu zeigt er nicht von selbst. Ein Skill für Commits (eine Anleitung, der der Agent bei jedem Commit folgt) legt den Prompt automatisch in einen Ordner `prompts` im Repository. Das richten wir in gitklar nicht ein, es ist ein Thema der Workshops zur Arbeit mit KI-Agenten auf der übernächsten Folie.
 :::
 
 ## Was ein Agent in deinem Repository macht {.smaller}
@@ -411,14 +524,11 @@ Du möchtest deinen Ordner oder deine Adresse nicht im Kochbuch haben? Schreib e
 
 ## Think {.smaller}
 
-Zwei Minuten allein. Mach dir Notizen zu vier Bereichen:
+Zwei Minuten allein. Mach dir Notizen zu vier Bereichen: **+** Was lief gut? **–** Was soll besser werden?
 
-| Bereich          | Was lief gut? | Was soll besser werden? |
-|------------------|---------------|-------------------------|
-| **Vorbereitung** |               |                         |
-| **Interaktion**  |               |                         |
-| **Präsentation** |               |                         |
-| **Inhalt**       |               |                         |
+<!-- Die Zeichnung stammt aus meinem Vortrag am EnhanceR Symposium (talk-enhancer, slides/img/drawing-form.svg): hier die Schritte 1 und 2, deutsch beschriftet, in den Farben dieser Folien. -->
+
+![](bilder/zeichnung-formular.svg){width="62%" fig-alt="Zeichnung: ein Blatt mit dem Titel Rückmeldung und vier Feldern: Vorbereitung, Interaktion, Präsentation, Inhalt. In jedem Feld steht eine Zeile mit einem Plus und eine mit einem Minus. Rechts daneben drei Schritte untereinander: think mit einer Person, pair mit zwei Personen, share mit drei Personen."}
 
 Der ganze Kurs zählt: die Vorbereitung, beide Workshops und die Zeit dazwischen.
 
@@ -462,8 +572,10 @@ Sieben Minuten, jede Person für sich: Füll das Formular aus.
 
 # Danke {background-color="#1e5a46"}
 
-## Danke!
+## Danke! {.smaller}
 
+:::: {.columns}
+::: {.column width="62%"}
 Die Aufzeichnung kommt per E-Mail.
 
 Diese Folien: <https://gitklar.ch/workshop/workshop-2.html>
@@ -471,3 +583,15 @@ Diese Folien: <https://gitklar.ch/workshop/workshop-2.html>
 Kurswebsite: <https://gitklar.ch/airetreat-01/>
 
 Folien erstellt mit revealjs und Quarto: <https://quarto.org/docs/presentations/revealjs/>
+:::
+
+::: {.column width="38%"}
+**Mein Newsletter «Zur Einsicht»**
+
+<!-- QR code: Rscript -e 'png("bilder/newsletter-qr.png", width=900, height=900); par(mar=c(0,0,0,0)); plot(qrcode::qr_code("<address below>", ecl="M")); dev.off()' -->
+
+![](bilder/newsletter-qr.png){width="240" fig-alt="QR-Code zur Anmeldung für den Newsletter Zur Einsicht"}
+
+<https://buttondown.com/bitz>
+:::
+::::
