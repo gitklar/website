@@ -88,17 +88,14 @@ Ein Satz zu meiner übrigen Arbeit, Wunsch aus der Umfrage: Ich arbeite an der E
 
 ## Deine Spuren {.smaller}
 
-Jeder Commit trägt vier Angaben: wer, wann, was, warum.
+Jeder Commit trägt vier Angaben: wer, wann, warum, was.
 
-::: hand
-**OFFEN:** Bildschirmfoto eines Commits des Kontos rainbow-train, mit Markierungen für Name, Adresse und Zeit. Datei: `bilder/spuren-commit.png`.
-:::
+![](bilder/spuren-commit.png){width="68%" fig-alt="Bildschirmfoto eines Commits im Repository kochbuch auf GitHub, mit vier Markierungen. Wer: das Konto rainbow-train. Wann: vor zwei Wochen. Warum: die Nachricht Pancakes hinzugefügt. Was: die zwei Dateien rezept.md und zutaten.csv im Ordner rezepte/rainbow-train, mit den neuen Zeilen in Grün."}
 
--   **Name und Adresse** stehen in jedem Commit, für alle, die das Repository lesen dürfen.
--   **Das Gespräch** im Pull request bleibt ebenfalls stehen: Kommentare, Antworten, der Merge.
+Name und Adresse stehen in jedem Commit. Auch das Gespräch im Pull request bleibt stehen.
 
 ::: {.notes}
-Bis 09:40, 3 Minuten für diese Folie. Das Bild zeigen, die drei Markierungen nennen. Ein Satz zur E-Mail-Adresse: Der Hinweis stand in den E-Mails und im Issue 30. Wer damit noch ein Problem hat, schreibt es ins eigene Issue «Zwischen den Workshops».
+Bis 09:40, 3 Minuten für diese Folie. Das Bild zeigen und die vier Markierungen nennen: wer (das Konto), wann, warum (die Nachricht zum Commit), was (die geänderten Dateien und Zeilen). Die E-Mail-Adresse zeigt diese Seite nicht an, sie steckt trotzdem im Commit. Ein Satz dazu: Der Hinweis stand in den E-Mails und im Issue 30. Wer damit noch ein Problem hat, schreibt es ins eigene Issue «Zwischen den Workshops».
 :::
 
 # Review und Merge {background-color="#1e5a46"}
