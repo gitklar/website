@@ -516,36 +516,38 @@ workshop/workshop-2.qmd im Repository gitklar/website.
 
 ## Der Commit hält fest, wer was geschrieben hat {.smaller}
 
-Ein Beispiel: die Folien von heute.
+Ein Beispiel: mein Vortrag «Git for Scientists» vom 22. September 2026.
 
 ::::: {.columns}
 ::: {.column width="33%"}
 **1. Meine Worte**
 
-Der Plan für heute und meine Anmerkungen zu den Folien.
+Die Gliederung des Vortrags, von mir geschrieben und committet.
 :::
 
 ::: {.column width="33%"}
 **2. Die Commits des Agenten**
 
-Im Commit steht eine Zeile wie `Assisted-by: Claude`.
+Der Agent baut daraus die Folien. Im Commit steht `Assisted-by: Claude`.
 :::
 
 ::: {.column width="33%"}
-**3. Die Änderung**
+**3. Die Prompts**
 
-Jede Zeile, rot und grün. Ich kann sie lesen und zurücknehmen.
+Was ich dem Agenten geschrieben habe, liegt im Ordner `prompts`, Wort für Wort.
 :::
 :::::
 
-[Die Geschichte dieser Folien auf GitHub](https://github.com/gitklar/website/commits/main/workshop/workshop-2.qmd)
+18 Commits an einem Tag: 6 von mir allein, 12 mit dem Agenten.
+
+[Die Folien](https://ghe-open.ch/slides/dsn-agentsforsci.html) · [Die Geschichte der Datei](https://github.com/Global-Health-Engineering/website/commits/main/slides/dsn-agentsforsci.qmd) · [Die Prompts](https://github.com/Global-Health-Engineering/website/tree/main/prompts) · [Die Erklärung zur KI-Nutzung](https://ghe-open.ch/slides/dsn-agentsforsci-ai-declaration.html)
 
 ::: hand
-Auch der Prompt kann mit jedem Commit abgelegt werden, automatisch, in einem Ordner `prompts`.
+Ein Skill legt die Prompts bei jedem Commit automatisch ab.
 :::
 
 ::: {.notes}
-Das zweite Bild der Zeichnung an einem echten Fall: diese Folien. Der Agent übernimmt die Handgriffe: Commits, Branches, Pull requests. Du hast jeden davon einmal von Hand gemacht und weisst darum, was er tut. Du liest weiter, was sich geändert hat, und du liest den Pull request. 1: Der Plan für heute und meine Anmerkungen nach jeder Durchsicht der Folien sind von mir. 2: Ein Agent hat die Folien daraus gebaut und überarbeitet. Diese Commits tragen eine Zeile wie «Assisted-by: Claude». In älteren Commits heisst dieselbe Angabe «Co-Authored-By: Claude». 3: Zu jedem Commit zeigt GitHub jede geänderte Zeile. Ich kann sie lesen und zurücknehmen. Wer mag, öffnet den Link: Es ist die Geschichte der Datei `workshop-2.qmd` im öffentlichen Repository `gitklar/website`. Der Punkt: Eine Geschichte zeigt, was von mir ist und was der Agent geschrieben hat. Das brauchst du, wenn du gegenüber einer Kundin, einem Team oder in einer Publikation sagen willst, wo KI mitgearbeitet hat. Zum Hinweis: Der Commit zeigt die Änderung, den Prompt dazu zeigt er nicht von selbst. Ein Skill für Commits (eine Anleitung, der der Agent bei jedem Commit folgt) kann den Prompt automatisch in einen Ordner `prompts` im Repository legen. Das richten wir in gitklar nicht ein, es ist ein Thema der Workshops zur Arbeit mit KI-Agenten im nächsten Abschnitt.
+Das zweite Bild der Zeichnung an einem echten Fall: mein Vortrag vor dem Data Stewardship Network der ETH Zürich am 22. September 2026, «Git for Scientists, so that we can still prove what is human». Die Folien sind englisch, das Repository ist öffentlich. 1: Am Morgen des 21. September habe ich die Gliederung in meinen Worten geschrieben und committet, 147 Zeilen, ohne Agent. 2: Der Agent hat daraus die Folien gebaut. Sein erster Commit: 258 Zeilen neu, 62 entfernt. Er trägt die Zeile «Assisted-by: Claude» und das Modell. Danach wechseln sich meine Commits und die des Agenten ab, 18 an diesem Tag. 3: Zu jedem Commit des Agenten liegen meine Prompts als Dateien im Ordner `prompts`, mit Uhrzeit und Modell. Der vierte Link: Aus diesen Spuren hat der Agent eine Erklärung zur KI-Nutzung geschrieben, die ich gelesen und veröffentlicht habe. Der Punkt: Eine Geschichte zeigt, was von mir ist und was der Agent geschrieben hat. Das brauchst du, wenn du gegenüber einer Kundin, einem Team oder in einer Publikation sagen willst, wo KI mitgearbeitet hat. Der Agent übernimmt die Handgriffe: Commits, Branches, Pull requests. Du hast jeden davon einmal von Hand gemacht und weisst darum, was er tut. Zum Hinweis im Kasten: Ein Skill für Commits ist eine Anleitung, der der Agent bei jedem Commit folgt. Wo die Prompts liegen, entscheidest du einmal pro Projekt: auf deinem Laptop, auf GitHub in einem privaten Repository oder öffentlich. Das richten wir in gitklar nicht ein, es ist ein Thema der Workshops zur Arbeit mit KI-Agenten im nächsten Abschnitt.
 :::
 
 # Wie es weitergeht {background-color="#1e5a46"}
