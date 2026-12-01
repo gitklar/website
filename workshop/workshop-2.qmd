@@ -15,22 +15,23 @@ format:
     controls: true
     toc: false
     lightbox: false
+    # drawing tools: write on a slide (key C) or on a board (key B)
+    chalkboard: true
     include-in-header:
       # Plausible analytics, no cookies, as on the rest of the site
       - text: |
           <script defer data-domain="gitklar.ch" src="https://plausible.io/js/script.js"></script>
+# Folien für Workshop 2 der Gruppe airetreat-01, Mittwoch, 2. Dezember 2026,
+# 09:30 bis 11:30 Uhr, Zoom. Geschrieben am 24. November 2026 aus
+# workshop-2-outline.md. Aufbau wie Workshop 1 (Ich bin dran, Wir sind dran,
+# Ihr seid dran, Uhrzeiten in den Notizen).
+# Stellen, die noch eine Entscheidung oder ein Bild brauchen, tragen das Wort
+# OFFEN. Suche danach, bevor die Folien gezeigt werden.
+# Die Zeichnungen entstehen aus bilder/zeichnungen.js.
+# Rendern: quarto render workshop/workshop-2.qmd
+# Dieser Text steht im Kopf und nicht als HTML-Kommentar darunter, weil ein
+# Kommentar vor der ersten Überschrift eine leere Folie erzeugt.
 ---
-
-<!--
-Folien für Workshop 2 der Gruppe airetreat-01, Mittwoch, 2. Dezember 2026,
-09:30 bis 11:30 Uhr, Zoom. Geschrieben am 24. November 2026 aus
-workshop-2-outline.md. Aufbau wie Workshop 1 (Ich bin dran, Wir sind dran,
-Ihr seid dran, Uhrzeiten in den Notizen).
-Stellen, die noch eine Entscheidung oder ein Bild brauchen, tragen das Wort
-OFFEN. Suche danach, bevor die Folien gezeigt werden.
-Die Zeichnungen entstehen aus bilder/zeichnungen.js.
-Rendern: quarto render workshop/workshop-2.qmd
--->
 
 # Willkommen {background-color="#1e5a46"}
 
@@ -254,8 +255,6 @@ Niemand klickt mit. Ein Konflikt ist kein Fehler, er ist eine Frage an dich.
 
 ## Pause
 
-Bis 10:25 Uhr.
-
 {{< countdown "10:00" >}}
 
 ::: hand
@@ -272,19 +271,22 @@ Danach kommt dein eigenes Projekt auf GitHub. Leg den Ordner bereit.
 10:25. Du entscheidest, wo dein Projekt liegt. Allein: im eigenen Konto. Mit anderen: in einer eigenen Organisation. In der Organisation gitklar lesen alle aus dem Kurs mit, dort gehört es nicht hin. 3 Minuten für diese und die zwei nächsten Folien.
 :::
 
-## Vier Fragen an deinen Ordner {.smaller}
+## Drei Fragen an deinen Ordner {.smaller}
 
-Du hast sie in der Vorbereitung beantwortet. Zur Erinnerung:
+Die Fragen aus der Vorbereitung:
 
 ::: incremental
 1.  **Wo liegt er?** Nicht in iCloud, OneDrive oder Dropbox.
 2.  **Wie gross ist die grösste Datei?** Über 50 MB bleibt draussen.
 3.  **Gibt es etwas, das niemand sonst sehen darf?** Passwörter, Schlüssel, Daten anderer Personen.
-4.  **Gibt es einen versteckten Ordner `.git`?** Er wird nicht mitkopiert.
+:::
+
+::: hand
+Noch keinen Ordner vorbereitet? Das ist in Ordnung. Du bekommst gleich einen Übungsordner von mir.
 :::
 
 ::: {.notes}
-Eine Wiederholung, eine Minute. Die Fragen stehen auf der Seite «Dein eigenes Projekt vorbereiten».
+Eine Minute. Die Fragen stehen auf der Seite «Dein eigenes Projekt vorbereiten». Die meisten haben sie noch nicht beantwortet, das ist in Ordnung: Wir beantworten sie jetzt, und wer keinen Ordner hat, arbeitet mit dem Übungsordner, den Link stelle ich vor den Breakout-Räumen in den Chat. Ein versteckter Ordner `.git` im eigenen Ordner kann vorkommen, wie bei der Übung in Workshop 1. Er wird nicht mitkopiert. Das behandle ich heute nicht eigens.
 :::
 
 ## Welche Dateien zeigt Git? {.smaller}
@@ -329,18 +331,17 @@ Mein Ordner `ferienplanung`:
 -   zwei Textdateien
 -   eine Datei `.DS_Store`
 -   eine Datei `passwort.txt`
--   ein versteckter Ordner `.git`
 
 ::: aufgabe
 Frage an euch: **Was davon gehört nicht auf GitHub?**
 :::
 
 ::: {.fragment}
-`passwort.txt` und `.DS_Store` ignoriere ich im Reiter **Changes** mit einem Rechtsklick. Git schreibt sie in die Datei `.gitignore`. Den Ordner `.git` kopiere ich nicht mit.
+`passwort.txt` und `.DS_Store` ignoriere ich im Reiter **Changes** mit einem Rechtsklick. Git schreibt sie in die Datei `.gitignore`.
 :::
 
 ::: {.notes}
-Der zweite Durchgang, als rainbow-train. Die vier Fragen im Finder stellen. Repository ferienplanung anlegen: Owner ist das eigene Konto, Private, Add README. Klonen nach gitrepos/gh-rainbow-train/. Dateien kopieren, ohne .git. In Changes: Rechtsklick auf passwort.txt und .DS_Store, Ignore File (Add to .gitignore). Die Datei .gitignore erscheint in der Liste. Summary «Projektdateien hinzugefügt», Commit to main, Push origin. Auf GitHub zeigen: passwort.txt ist nicht da. Der Übungsordner für alle ohne eigenes Projekt enthält dieselben drei Dateien wie diese Demo: `reiseplan.md`, `packliste.csv` und `passwort.txt`.
+Der zweite Durchgang, als rainbow-train. Die drei Fragen im Finder stellen. Repository ferienplanung anlegen: Owner ist das eigene Konto, Private, Add README. Klonen nach gitrepos/gh-rainbow-train/. Dateien kopieren, ohne .git. In Changes: Rechtsklick auf passwort.txt und .DS_Store, Ignore File (Add to .gitignore). Die Datei .gitignore erscheint in der Liste. Summary «Projektdateien hinzugefügt», Commit to main, Push origin. Auf GitHub zeigen: passwort.txt ist nicht da. Der Übungsordner für alle ohne eigenes Projekt enthält dieselben drei Dateien wie diese Demo: `reiseplan.md`, `packliste.csv` und `passwort.txt`.
 :::
 
 ## Dein Projekt kommt auf GitHub {.smaller}
@@ -356,7 +357,7 @@ Zu zweit im selben Breakout-Raum wie vorhin, 15 Minuten. Jede Person arbeitet am
 
 1.  Auf GitHub: **New repository**. Owner ist dein Konto, **Private**, **Add README** an.
 2.  In GitHub Desktop: **File**, **Clone Repository**, nach `gitrepos/gh-dein-benutzername/`.
-3.  Kopiere deine Dateien in den geklonten Ordner, ohne `.git`.
+3.  Kopiere deine Dateien in den geklonten Ordner.
 4.  Lies den Reiter **Changes**. Ignoriere, was nicht hineingehört.
 5.  **Commit to main**, **Push origin**.
 6.  Öffne das Repository auf GitHub und prüfe, dass dort **Private** steht.
@@ -488,7 +489,7 @@ Ein Satz an den Agenten: «Bring diesen Ordner als privates Repository auf GitHu
 gitklar ist kein KI-Kurs. Es gibt dir Grundlagen für sicheres und nachvollziehbares Arbeiten.
 
 ::: {.notes}
-Der Agent stellt die vier Fragen an den Ordner nicht von selbst. Er committet, was da ist. Darum stellst du sie vorher.
+Der Agent stellt die drei Fragen an den Ordner nicht von selbst. Er committet, was da ist. Darum stellst du sie vorher.
 :::
 
 ## Wie du mit mir weiterarbeiten kannst {.smaller}
@@ -522,34 +523,51 @@ Du möchtest deinen Ordner oder deine Adresse nicht im Kochbuch haben? Schreib e
 
 # Eure Rückmeldung {background-color="#1e5a46"}
 
-## Think {.smaller}
+## Think, Pair, Share {.smaller}
 
-Zwei Minuten allein. Mach dir Notizen zu vier Bereichen: **+** Was lief gut? **–** Was soll besser werden?
+Drei Schritte zu eurer Rückmeldung: allein, zu zweit, dann ins Formular.
 
-<!-- Die Zeichnung stammt aus meinem Vortrag am EnhanceR Symposium (talk-enhancer, slides/img/drawing-form.svg): hier die Schritte 1 und 2, deutsch beschriftet, in den Farben dieser Folien. -->
+<!-- Die Zeichnung entsteht aus bilder/zeichnungen.js. Sie folgt der Zeichnung des Formulars aus meinem Vortrag am EnhanceR Symposium (talk-enhancer, slides/img/drawing-form.svg). -->
 
-![](bilder/zeichnung-formular.svg){width="62%" fig-alt="Zeichnung: ein Blatt mit dem Titel Rückmeldung und vier Feldern: Vorbereitung, Interaktion, Präsentation, Inhalt. In jedem Feld steht eine Zeile mit einem Plus und eine mit einem Minus. Rechts daneben drei Schritte untereinander: think mit einer Person, pair mit zwei Personen, share mit drei Personen."}
+![](bilder/zeichnung-formular.svg){width="66%" fig-alt="Zeichnung: ein Blatt mit dem Titel Rückmeldung. Zuoberst eine Skala von 1 bis 5, die 3 ist ausgefüllt und heisst Erwartungen voll erfüllt. Darunter vier Felder: Vorbereitung, Interaktion, Präsentation, Inhalt. In jedem Feld steht eine Zeile mit einem Plus und eine mit einem Minus. Rechts daneben drei Schritte untereinander: think mit einer Person, pair mit zwei Personen, share mit drei Personen."}
 
 Der ganze Kurs zählt: die Vorbereitung, beide Workshops und die Zeit dazwischen.
 
-{{< countdown "2:00" >}}
+::: {.notes}
+11:15, 2 Minuten für die Methode. Das Formular hat eine Frage zum Ankreuzen und vier Bereiche mit je zwei Feldern. Think: 3 Minuten allein, mit Notizen. Pair: 5 Minuten zu zweit. Share: 7 Minuten, jede Person füllt das Formular aus. Dann weiter zur nächsten Folie, dort stehen die Stichworte und die Uhr.
+:::
+
+## Think {.smaller}
+
+**Der Kurs hat ...** 1 bis 5. Eine 3 heisst: meine Erwartungen voll erfüllt. Das wären fünf Sterne auf Google.
+
+| Bereich          | Was dazugehört                                                         |
+|------------------|------------------------------------------------------------------------|
+| **Vorbereitung** | dein Issue mit den Schritten, die Seiten auf gitklar.ch, das Rezept, meine E-Mails |
+| **Interaktion**  | Breakout-Räume, Fragen im Chat und im Issue, der Austausch             |
+| **Präsentation** | Folien, Demos am Bildschirm, Erklärungen, Tempo                        |
+| **Inhalt**       | Repository, Commit, Pull request, Review, eigenes Projekt, Issues, KI-Agenten |
+
+Zu jedem Bereich: **Was lief gut?** und **Was soll besser werden?**
+
+{{< countdown "3:00" >}}
 
 ::: {.notes}
-11:15, 2 Minuten. Niemand spricht.
+3 Minuten allein. Niemand spricht. Die Stichworte sind die des Formulars, ihr schreibt sie auf Papier oder in eine Notiz. Zur Skala ein Satz: Eine 3 ist die Antwort von jemandem, der bekommen hat, wofür er oder sie gekommen ist. 4 und 5 sind für mehr als das.
 :::
 
 ## Pair {.smaller}
 
 ::: aufgabe
-Sechs Minuten zu zweit in einem Breakout-Raum.
+Fünf Minuten zu zweit in einem Breakout-Raum.
 
 Erzählt euch, was ihr notiert habt. Was sagt ihr beide? Wo seht ihr es verschieden?
 :::
 
-{{< countdown "6:00" >}}
+{{< countdown "5:00" >}}
 
 ::: {.notes}
-11:17, 6 Minuten. Neue Räume zu zweit, automatisch zugeteilt.
+11:20, 5 Minuten. Neue Räume zu zweit, automatisch zugeteilt.
 :::
 
 ## Share {.smaller}
@@ -567,7 +585,7 @@ Sieben Minuten, jede Person für sich: Füll das Formular aus.
 {{< countdown "7:00" >}}
 
 ::: {.notes}
-11:23, 7 Minuten. Link in den Chat. Das Formular hat die vier Bereiche mit je zwei Feldern, der Benutzername ist freiwillig.
+11:25, 7 Minuten. Link in den Chat. Das Formular hat die Frage zum Ankreuzen und die vier Bereiche mit je zwei Feldern, der Benutzername ist freiwillig.
 :::
 
 # Danke {background-color="#1e5a46"}
@@ -586,11 +604,11 @@ Folien erstellt mit revealjs und Quarto: <https://quarto.org/docs/presentations/
 :::
 
 ::: {.column width="38%"}
-**Mein Newsletter «Zur Einsicht»**
+**Mein Newsletter «bitz»**
 
 <!-- QR code: Rscript -e 'png("bilder/newsletter-qr.png", width=900, height=900); par(mar=c(0,0,0,0)); plot(qrcode::qr_code("<address below>", ecl="M")); dev.off()' -->
 
-![](bilder/newsletter-qr.png){width="240" fig-alt="QR-Code zur Anmeldung für den Newsletter Zur Einsicht"}
+![](bilder/newsletter-qr.png){width="240" fig-alt="QR-Code zur Anmeldung für den Newsletter bitz"}
 
 <https://buttondown.com/bitz>
 :::

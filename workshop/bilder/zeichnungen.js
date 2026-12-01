@@ -73,6 +73,45 @@ const haus = (x, w, titel, unter, tische) => {
 haus(60, 220, "dein Konto", "gehört dir", [[72, true]]);
 haus(400, 350, "eine Organisation", "gehört der Gruppe", [[30, true], [137, false], [244, false]]);
 
+// Zeichnung 3: das Formular für die Rückmeldung ---------------------------
+// Nach der Zeichnung des Formulars aus dem Vortrag am EnhanceR Symposium
+// (talk-enhancer, slides/img/make_drawings.js). Das Blatt beginnt mit der
+// Skala, wie das Formular des Kurses, dann die vier Bereiche. Rechts die
+// drei Schritte think, pair, share.
+const formular = [];
+const grey = "#b9b2a6";
+formular.push(rect(40, 20, 420, 374, { sw: 3 }));
+formular.push(text(60, 30, "Rückmeldung", { size: 28, bold: true }));
+[82, 132, 182, 232, 282].forEach((x, i) => {
+  const mitte = i === 2;
+  formular.push(ell(x, 96, 36, 36, mitte ? { fill: green, fillStyle: "solid", stroke: green, sw: 3 } : { sw: 2.5 }));
+  formular.push(text(x, 85, String(i + 1), { size: 21, bold: true, anchor: "middle", color: mitte ? white : ink }));
+});
+formular.push(text(312, 76, "3 = Erwartungen", { size: 17, bold: true, color: green }));
+formular.push(text(312, 98, "voll erfüllt", { size: 17, bold: true, color: green }));
+for (const [name, x, y] of [["Vorbereitung", 58, 132], ["Interaktion", 254, 132], ["Präsentation", 58, 262], ["Inhalt", 254, 262]]) {
+  formular.push(rect(x, y, 188, 116, { sw: 2.5 }));
+  formular.push(text(x + 12, y + 6, name, { size: 22, bold: true }));
+  formular.push(text(x + 12, y + 36, "+", { size: 27, bold: true, color: green }));
+  formular.push(line([[x + 40, y + 56], [x + 80, y + 50], [x + 122, y + 58], [x + 170, y + 52]], { curve: true, stroke: grey, sw: 2.5 }));
+  formular.push(text(x + 12, y + 70, "–", { size: 27, bold: true, color: green }));
+  formular.push(line([[x + 40, y + 90], [x + 84, y + 96], [x + 124, y + 86], [x + 170, y + 92]], { curve: true, stroke: grey, sw: 2.5 }));
+}
+const kopf = (x, y) => {
+  formular.push(ell(x, y, 40, 40, { fill: white, fillStyle: "solid", sw: 2.5 }));
+  formular.push(line([[x - 24, y + 52], [x - 16, y + 28], [x + 16, y + 28], [x + 24, y + 52]], { curve: true, sw: 2.5 }));
+};
+kopf(560, 70);
+formular.push(text(640, 52, "think", { size: 32, bold: true }));
+kopf(540, 200); kopf(592, 200);
+formular.push(text(640, 182, "pair", { size: 32, bold: true }));
+kopf(530, 330); kopf(578, 330); kopf(626, 330);
+formular.push(text(668, 312, "share", { size: 32, bold: true }));
+for (const y of [134, 264]) {
+  formular.push(line([[566, y], [566, y + 30]], { stroke: green, sw: 3 }));
+  formular.push(line([[554, y + 20], [566, y + 32], [578, y + 20]], { stroke: green, sw: 3 }));
+}
+
 // Schreiber ---------------------------------------------------------------
 const gen = rough.generator();
 
@@ -90,7 +129,7 @@ function svgOf(shapes, w, h) {
       let d;
       if (s.t === "rect") d = gen.rectangle(s.x, s.y, s.w, s.h, o);
       if (s.t === "ellipse") d = gen.ellipse(s.cx, s.cy, s.w, s.h, o);
-      if (s.t === "line") d = gen.linearPath(s.points, o);
+      if (s.t === "line") d = s.curve ? gen.curve(s.points, o) : gen.linearPath(s.points, o);
       for (const p of gen.toPaths(d)) {
         body += `<path d="${p.d}" stroke="${p.stroke}" stroke-width="${p.strokeWidth}" fill="${p.fill || "none"}" stroke-linecap="round" stroke-linejoin="round"/>`;
       }
@@ -147,6 +186,7 @@ function excalidrawOf(shapes) {
 // damit sie in jedem Aufbauschritt gleich gezeichnet ist.
 ordner.forEach((s, i) => { s.seed = 200 + i * 7; });
 ort.forEach((s, i) => { s.seed = 900 + i * 7; });
+formular.forEach((s, i) => { s.seed = 1500 + i * 7; });
 
 for (let step = 1; step <= 4; step += 1) {
   const shown = ordner.filter((s) => s.step <= step && !(s.until && step > s.until));
@@ -155,4 +195,6 @@ for (let step = 1; step <= 4; step += 1) {
 fs.writeFileSync(path.join(out, "zeichnung-ordner.excalidraw"), excalidrawOf(ordner.filter((s) => !s.until)));
 fs.writeFileSync(path.join(out, "zeichnung-ort.svg"), svgOf(ort, 800, 520));
 fs.writeFileSync(path.join(out, "zeichnung-ort.excalidraw"), excalidrawOf(ort));
+fs.writeFileSync(path.join(out, "zeichnung-formular.svg"), svgOf(formular, 800, 410));
+fs.writeFileSync(path.join(out, "zeichnung-formular.excalidraw"), excalidrawOf(formular));
 console.log("geschrieben");
