@@ -80,6 +80,9 @@ website:
         - section: "Für den Workshop 2"
           contents:
             - eigenes-projekt.qmd
+        - section: "Im Workshop 2"
+          contents:
+            - review-zu-zweit.qmd
         - section: "Nachschlagen"
           contents:
             - werkzeuge.qmd
