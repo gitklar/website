@@ -64,7 +64,7 @@ Dann gibt es noch keinen Ordner auf deinem Laptop. So bekommst du einen:
 
 ### Kein eigenes Projekt?
 
-Dann arbeitest du im Workshop mit einem Übungsordner, den ich bereitstelle, siehe [Im Workshop](#im-workshop). Die Schritte sind dieselben, und du wiederholst sie später mit einem echten Projekt.
+Das ist in Ordnung. Dann arbeitest du im Workshop mit einem Übungsordner. Du kannst ihn jetzt schon herunterladen: [uebung-projekt.zip](https://github.com/gitklar/website/releases/download/uebung-projekt/uebung-projekt.zip). Wie du ihn entpackst, steht unter [Im Workshop](#im-workshop). Die Schritte sind dieselben, und du wiederholst sie später mit einem echten Projekt.
 
 ::: {.content-visible when-profile="cohort"}
 ### Schritt 4: Bescheid geben
