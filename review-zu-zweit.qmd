@@ -1,0 +1,87 @@
+---
+title: "Review zu zweit"
+subtitle: "Die Schritte aus dem Workshop 2. Etwa 20 Minuten"
+---
+
+<!-- Geschrieben am 1. Dezember 2026 aus der Folie «Review zu zweit» von Workshop 2. Noch ohne Screenshots. zu prüfen: die Schritte mit zwei Testkonten durchspielen, vor allem die Namen der Knöpfe im Reiter Files changed. -->
+
+Diese Seite ist die Anleitung für die Übung im Workshop 2. Du liest den {{< gl "Pull request" >}} einer anderen Person im gitklar-Kochbuch, schreibst einen Kommentar, antwortest auf den Kommentar an deinem eigenen Rezept und mergst am Ende den Pull request der anderen Person. Das Lesen durch eine zweite Person heisst {{< gl Review >}}.
+
+- **Im Workshop 2:** Ihr arbeitet zu zweit in einem Breakout-Raum, 20 Minuten. Jede Person liest den Pull request der anderen, beide zur selben Zeit am eigenen Laptop. Eine Person kann den Bildschirm teilen.
+- **Kein offener Pull request?** Dann kommst du als zweite Person für das Review zu einem Paar: Du liest mit und schreibst einen Kommentar, das sind die Schritte 1, 3 und 4.
+
+## Bevor du anfängst
+
+Du brauchst deinen offenen Pull request im Kochbuch aus dem Workshop 1, siehe [Rezept per Pull request einreichen](rezept-einreichen.qmd), und das Kochbuch auf deinem Laptop in GitHub Desktop.
+
+Die Pull requests stehen auf [github.com/gitklar/kochbuch/pulls](https://github.com/gitklar/kochbuch/pulls).
+
+## Schritt 1: den Pull request der anderen Person öffnen
+
+1. Öffne [github.com/gitklar/kochbuch/pulls](https://github.com/gitklar/kochbuch/pulls).
+2. Klicke auf den Pull request deiner Partnerin oder deines Partners. Der Titel ist der Name des Gerichts, darunter steht der Benutzername.
+
+## Schritt 2: um ein Review bitten
+
+1. Öffne deinen eigenen Pull request.
+2. Klicke rechts in der Spalte auf **Reviewers**.
+3. Tippe den Benutzernamen der anderen Person und klicke darauf. Ihr Name steht jetzt unter **Reviewers**.
+
+So bittet ihr euch gegenseitig um ein Review. Die andere Person bekommt eine E-Mail von GitHub.
+
+## Schritt 3: das Rezept lesen
+
+1. Geh zurück zum Pull request der anderen Person.
+2. Klicke auf den Reiter **Files changed**. Du siehst die Dateien des Rezepts. Jede neue Zeile ist grün und beginnt mit einem Plus.
+3. Lies das Rezept und such nach drei Dingen:
+   - Für wie viele Personen ist das Rezept?
+   - Gibt es eine Zutat ohne Menge oder ohne Einheit?
+   - Bei welchem Schritt würdest du nachfragen?
+
+## Schritt 4: einen Kommentar auf eine Zeile schreiben
+
+1. Fahre im Reiter **Files changed** mit der Maus über die Zeile, zu der du etwas sagen willst. Am Zeilenanfang erscheint ein blaues Plus.
+2. Klicke auf das Plus. Unter der Zeile öffnet sich ein Textfeld.
+3. Schreib deinen Kommentar, zum Beispiel `Für wie viele Personen ist die Menge gedacht?`
+4. Klicke auf **Add single comment**.
+
+Schreib mindestens einen Kommentar. Eine Frage oder ein Lob zählt ebenfalls.
+
+## Schritt 5: auf den Kommentar an deinem Rezept antworten
+
+Die andere Person hat einen Kommentar an deinem Rezept geschrieben. Du antwortest mit einem {{< gl Commit >}}.
+
+1. Öffne deinen eigenen Pull request und lies den Kommentar.
+2. Öffne GitHub Desktop. Oben steht **Current Repository: kochbuch** und **Current Branch: rezept-dein-benutzername**. Steht dort etwas anderes, wähle beides aus.
+3. Öffne die Datei deines Rezepts auf deinem Laptop im Ordner `kochbuch/rezepte/dein-benutzername` mit deinem Texteditor. Ändere, worum es im Kommentar geht, und speichere.
+4. In GitHub Desktop steht die Datei jetzt im Reiter **Changes**. Schreib bei **Summary** eine Nachricht, zum Beispiel `Personenzahl ergänzt`.
+5. Klicke auf **Commit to rezept-dein-benutzername**, dann auf **Push origin**.
+6. Lade deinen Pull request im Browser neu. Der neue Commit steht unter dem Kommentar.
+
+Du kannst auf den Kommentar auch mit Worten antworten: im Textfeld **Reply…** unter dem Kommentar.
+
+## Schritt 6: freigeben und mergen
+
+Du gibst den Pull request der anderen Person frei und mergst ihn. Deinen eigenen mergt die andere Person.
+
+1. Öffne den Pull request der anderen Person und klicke auf den Reiter **Files changed**.
+2. Klicke oben rechts auf **Review changes**.
+3. Wähle **Approve** und klicke auf **Submit review**.
+4. Geh zurück zum Reiter **Conversation**. Klicke unten auf **Merge pull request**, dann auf **Confirm merge**.
+
+Der Pull request trägt jetzt die Marke **Merged**. Das Rezept steht im Kochbuch auf `main`. Das heisst {{< gl Merge >}}.
+
+## Geschafft, wenn
+
+Beide Pull requests die Marke **Merged** tragen und beide Rezepte auf [github.com/gitklar/kochbuch](https://github.com/gitklar/kochbuch) im Ordner `rezepte` liegen.
+
+## Hängt es?
+
+- **Der Benutzername fehlt in der Liste bei Reviewers.** Tippe ihn ganz aus. Erscheint er nicht, macht ohne diesen Schritt weiter und sagt es mir nach der Übung.
+- **Das blaue Plus erscheint nicht.** Du bist im Reiter **Conversation**. Wechsle zum Reiter **Files changed**.
+- **Der Knopf heisst Start a review.** Er sammelt mehrere Kommentare. Klicke auf **Add single comment**, dann steht dein Kommentar sofort da.
+- **Push origin fehlt, oben steht Fetch origin.** Dann ist der Commit noch nicht gemacht oder schon gepusht. Schau im Reiter **History**, ob dein Commit dort steht.
+- **Der Commit liegt auf main statt auf deinem Branch.** Solange du noch nicht gepusht hast, zeigt GitHub Desktop unten links unter dem Commit den Knopf **Undo**. Klicke darauf, wähle bei **Current Branch** deinen Branch `rezept-dein-benutzername` und nimm die Änderung mit.
+- **Merge pull request ist grau.** Lies die Meldung über dem Knopf und schreib sie in den Zoom-Chat.
+- **Nicht fertig geworden?** Macht die restlichen Schritte nach dem Workshop. Pull requests, die offen bleiben, merge ich.
+- Alles andere: Kommentar in dein Issue im Repository [gitklar/vorbereitung](https://github.com/gitklar/vorbereitung), mit Screenshot.

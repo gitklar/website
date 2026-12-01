@@ -15,8 +15,6 @@ project:
     - "*.qmd"
     - "vorbereitung/*.qmd"
     - "workshop/*.qmd"
-    # the deck of workshop 2 is in work: not published until this line is removed
-    - "!workshop/workshop-2.qmd"
   # the practice games: static pages, published as they are (spiel/README.md)
   resources:
     - "spiel/*.html"
@@ -82,12 +80,19 @@ website:
         - section: "Für den Workshop 2"
           contents:
             - eigenes-projekt.qmd
+        - section: "Im Workshop 2"
+          contents:
+            - review-zu-zweit.qmd
         - section: "Nachschlagen"
           contents:
             - werkzeuge.qmd
             - ki-werkzeuge.qmd
             - glossar.qmd
             - begriffe.qmd
+        - section: "Zum Üben"
+          contents:
+            - text: "Zwei Spiele im Browser"
+              href: https://gitklar.ch/spiel/
   page-footer:
     left: "gitklar von bitz. Lars Schöbitz GmbH, Zürich. Kontakt: lars@lse.de"
     right: "[Quellcode](https://github.com/gitklar/website)"

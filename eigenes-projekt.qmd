@@ -3,7 +3,7 @@ title: "Dein eigenes Projekt vorbereiten"
 subtitle: "Für den Workshop 2. Etwa 30 Minuten"
 ---
 
-<!-- Geschrieben am 23. November 2026 aus dem Plan für Workshop 2. Die Schritte im Workshop sind noch nicht mit einem Testkonto durchgespielt. -->
+<!-- Geschrieben am 23. November 2026 aus dem Plan für Workshop 2. Der Abschnitt «Im Workshop» kam am 1. Dezember 2026 dazu, aus der Folie «Dein Projekt kommt auf GitHub», noch ohne Screenshots. zu prüfen: die Schritte im Workshop mit einem Testkonto durchspielen. -->
 
 Das Rezept war die Übung. Im Workshop 2 kommt dein eigenes Projekt dazu: Du bringst einen Ordner mit, an dem du wirklich arbeitest, und am Ende des Workshops liegt er als {{< gl Repository >}} auf GitHub. Damit hast du nach dem Kurs einen Ort, an dem du weitermachst.
 
@@ -64,13 +64,82 @@ Dann gibt es noch keinen Ordner auf deinem Laptop. So bekommst du einen:
 
 ### Kein eigenes Projekt?
 
-Dann legen wir im Workshop einen Übungsordner an. Die Schritte sind dieselben, und du wiederholst sie später mit einem echten Projekt.
+Das ist in Ordnung. Dann arbeitest du im Workshop mit einem Übungsordner. Du kannst ihn jetzt schon herunterladen: [uebung-projekt.zip](https://github.com/gitklar/website/releases/download/uebung-projekt/uebung-projekt.zip). Wie du ihn entpackst, steht unter [Im Workshop](#im-workshop). Die Schritte sind dieselben, und du wiederholst sie später mit einem echten Projekt.
 
 ::: {.content-visible when-profile="cohort"}
 ### Schritt 4: Bescheid geben
 
 Schreib bis Montag, 30. November, in dein Issue «Zwischen den Workshops», ob du ein eigenes Projekt mitbringst: [Liste der Issues](https://github.com/gitklar/vorbereitung/issues). Ein Satz reicht. Fragen zu deinem Projekt gehören ebenfalls dorthin.
 :::
+
+## Im Workshop {#im-workshop}
+
+Das sind die Schritte der Übung im Workshop 2. Ihr arbeitet zu zweit in einem Breakout-Raum, 15 Minuten. Jede Person arbeitet am eigenen Ordner, die andere hilft. Niemand muss den Bildschirm teilen.
+
+### Kein eigenes Projekt? Der Übungsordner
+
+1. Lade den Übungsordner herunter: [uebung-projekt.zip](https://github.com/gitklar/website/releases/download/uebung-projekt/uebung-projekt.zip).
+2. Entpacke die Datei mit einem Doppelklick. Auf Windows: Rechtsklick, dann **Alle extrahieren…**.
+3. Verschiebe den Ordner `uebung-projekt` nach «Dokumente». Auf Windows entsteht beim Entpacken oft ein Ordner im Ordner, `uebung-projekt/uebung-projekt`. Nimm den inneren.
+
+Im Ordner liegen drei Dateien: `reiseplan.md`, `packliste.csv` und `passwort.txt`. Der Inhalt ist erfunden.
+
+### Schritt 1: ein privates Repository anlegen
+
+1. Öffne [github.com](https://github.com). Klicke oben rechts auf das Plus, dann auf **New repository**.
+2. Bei **Owner** steht dein Konto. Lass es so.
+3. Schreib bei **Repository name** den Namen deines Projekts, in Kleinbuchstaben und mit Bindestrichen, zum Beispiel `uebung-projekt`.
+4. Wähle bei der Sichtbarkeit **Private**.
+5. Schalte **Add README** ein.
+6. Klicke auf **Create repository**.
+
+### Schritt 2: das Repository klonen
+
+1. Öffne GitHub Desktop. Klicke im Menü auf **File**, dann auf **Clone Repository…**.
+2. Wähle im Reiter **GitHub.com** dein neues Repository.
+3. Prüfe das Feld **Local Path**. Der Pfad soll auf `gitrepos/gh-dein-benutzername/` und den Namen des Repositorys enden. Steht dort etwas anderes, klicke auf **Choose…**, geh in den Ordner **Dokumente/gitrepos**, lege dort den Ordner `gh-dein-benutzername` an und wähle ihn.
+4. Klicke auf **Clone**.
+
+### Schritt 3: deine Dateien hineinkopieren
+
+1. Klicke in GitHub Desktop im Menü auf **Repository**, dann auf **Show in Finder**. Auf Windows heisst der Eintrag **Show in Explorer**. Der geklonte Ordner öffnet sich. Darin liegt die Datei `README.md`.
+2. Öffne in einem zweiten Fenster deinen Projektordner oder den Ordner `uebung-projekt`.
+3. Kopiere die Dateien aus deinem Ordner in den geklonten Ordner.
+
+### Schritt 4: den Reiter Changes lesen
+
+1. Wechsle zu GitHub Desktop. Im Reiter **Changes** stehen links deine Dateien, jede mit einem Häkchen.
+2. Lies die Liste. Was soll niemand sonst sehen? Im Übungsordner ist es die Datei `passwort.txt`.
+3. Klicke mit der rechten Maustaste auf eine solche Datei, dann auf **Ignore File (Add to .gitignore)**. Die Datei verschwindet aus der Liste, und die Datei `.gitignore` erscheint. Git lässt die Datei von jetzt an weg.
+4. Auf macOS steht oft eine Datei `.DS_Store` in der Liste. Ignoriere sie auf dieselbe Weise.
+
+### Schritt 5: Commit und Push
+
+1. Schreib unten links bei **Summary** eine Nachricht, zum Beispiel `Projektdateien hinzugefügt`.
+2. Klicke auf **Commit to main**.
+3. Klicke oben auf **Push origin**.
+
+### Schritt 6: auf GitHub prüfen
+
+1. Klicke in GitHub Desktop im Menü auf **Repository**, dann auf **View on GitHub**.
+2. Neben dem Namen des Repositorys steht **Private**.
+3. Deine Dateien sind da. Die Dateien, die du ignoriert hast, fehlen.
+
+### Schritt 7: Unterstützung, wenn du möchtest
+
+Du möchtest nach dem Kurs Unterstützung an deinem Projekt? Lade mich in dein Repository ein:
+
+1. Klicke im Repository auf GitHub auf **Settings**, dann links auf **Collaborators**.
+2. Klicke auf **Add people**, tippe `larnsce` und wähle das Konto aus.
+3. Klicke auf **Add larnsce to this repository**.
+
+Ich bekomme eine Einladung und melde mich in deinem Repository.
+
+### Geschafft, wenn
+
+Dein Repository auf GitHub **Private** ist, deine Dateien darin liegen und im Übungsordner die Datei `passwort.txt` fehlt.
+
+Ab jetzt ist der geklonte Ordner dein Projekt. Den alten Ordner benennst du um, zum Beispiel mit der Endung `-alt`.
 
 ## Wie es nach dem Kurs weitergeht {#wie-es-nach-dem-kurs-weitergeht}
 
