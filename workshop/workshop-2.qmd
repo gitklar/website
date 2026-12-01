@@ -528,7 +528,7 @@ Der Plan für heute und meine Anmerkungen zu den Folien.
 ::: {.column width="33%"}
 **2. Die Commits des Agenten**
 
-Im Commit steht eine Zeile wie `Co-Authored-By: Claude`.
+Im Commit steht eine Zeile wie `Assisted-by: Claude`.
 :::
 
 ::: {.column width="33%"}
@@ -545,7 +545,7 @@ Auch der Prompt kann mit jedem Commit abgelegt werden, automatisch, in einem Ord
 :::
 
 ::: {.notes}
-Das zweite Bild der Zeichnung an einem echten Fall: diese Folien. Der Agent übernimmt die Handgriffe: Commits, Branches, Pull requests. Du hast jeden davon einmal von Hand gemacht und weisst darum, was er tut. Du liest weiter, was sich geändert hat, und du liest den Pull request. 1: Der Plan für heute und meine Anmerkungen nach jeder Durchsicht der Folien sind von mir. 2: Ein Agent hat die Folien daraus gebaut und überarbeitet. Diese Commits tragen eine Zeile wie «Co-Authored-By: Claude». 3: Zu jedem Commit zeigt GitHub jede geänderte Zeile. Ich kann sie lesen und zurücknehmen. Wer mag, öffnet den Link: Es ist die Geschichte der Datei `workshop-2.qmd` im öffentlichen Repository `gitklar/website`. Der Punkt: Eine Geschichte zeigt, was von mir ist und was der Agent geschrieben hat. Das brauchst du, wenn du gegenüber einer Kundin, einem Team oder in einer Publikation sagen willst, wo KI mitgearbeitet hat. Zum Hinweis: Der Commit zeigt die Änderung, den Prompt dazu zeigt er nicht von selbst. Ein Skill für Commits (eine Anleitung, der der Agent bei jedem Commit folgt) kann den Prompt automatisch in einen Ordner `prompts` im Repository legen. Das richten wir in gitklar nicht ein, es ist ein Thema der Workshops zur Arbeit mit KI-Agenten im nächsten Abschnitt.
+Das zweite Bild der Zeichnung an einem echten Fall: diese Folien. Der Agent übernimmt die Handgriffe: Commits, Branches, Pull requests. Du hast jeden davon einmal von Hand gemacht und weisst darum, was er tut. Du liest weiter, was sich geändert hat, und du liest den Pull request. 1: Der Plan für heute und meine Anmerkungen nach jeder Durchsicht der Folien sind von mir. 2: Ein Agent hat die Folien daraus gebaut und überarbeitet. Diese Commits tragen eine Zeile wie «Assisted-by: Claude». In älteren Commits heisst dieselbe Angabe «Co-Authored-By: Claude». 3: Zu jedem Commit zeigt GitHub jede geänderte Zeile. Ich kann sie lesen und zurücknehmen. Wer mag, öffnet den Link: Es ist die Geschichte der Datei `workshop-2.qmd` im öffentlichen Repository `gitklar/website`. Der Punkt: Eine Geschichte zeigt, was von mir ist und was der Agent geschrieben hat. Das brauchst du, wenn du gegenüber einer Kundin, einem Team oder in einer Publikation sagen willst, wo KI mitgearbeitet hat. Zum Hinweis: Der Commit zeigt die Änderung, den Prompt dazu zeigt er nicht von selbst. Ein Skill für Commits (eine Anleitung, der der Agent bei jedem Commit folgt) kann den Prompt automatisch in einen Ordner `prompts` im Repository legen. Das richten wir in gitklar nicht ein, es ist ein Thema der Workshops zur Arbeit mit KI-Agenten im nächsten Abschnitt.
 :::
 
 # Wie es weitergeht {background-color="#1e5a46"}
