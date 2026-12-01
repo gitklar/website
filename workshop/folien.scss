@@ -59,3 +59,10 @@ $presentation-h2-font-size: 1.4em !default;
 .reveal .geschichte .r-stack { display: grid; grid-template-rows: auto; }
 .reveal .geschichte .r-stack > p { width: 100%; margin: 0; text-align: center; }
 .reveal .geschichte .r-stack img { width: auto; height: auto; max-width: 100%; max-height: 590px; margin: 0 auto; }
+
+// The folder drawing in a column: the left part of the drawing (the folder
+// and its issues), without the empty space kept for the history.
+.reveal .ordner-ausschnitt { width: 480px; height: 350px; overflow: hidden; }
+.reveal .ordner-ausschnitt .r-stack { display: grid; grid-template-rows: auto; justify-items: start; }
+.reveal .ordner-ausschnitt .r-stack > p { margin: 0; }
+.reveal .ordner-ausschnitt .r-stack img { width: 711px; max-width: none; max-height: none; margin: -45px 0 0 0; }

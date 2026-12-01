@@ -198,7 +198,7 @@ Lehn dich zurück und schau zu. Ich zeige einen offenen Pull request im Kochbuch
 [Ihr seid dran]{.dran .ihr}
 
 ::: aufgabe
-Ihr arbeitet zu zweit in einem Breakout-Raum, 20 Minuten. Jede Person liest den Pull request der anderen.
+Ihr arbeitet zu zweit in einem Breakout-Raum, 20 Minuten. Jede Person liest den Pull request der anderen. Die Schritte zum Durcharbeiten: [gitklar.ch/airetreat-01/review-zu-zweit.html](https://gitklar.ch/airetreat-01/review-zu-zweit.html)
 
 1.  Öffne den Pull request deiner Partnerin oder deines Partners in `gitklar/kochbuch`.
 2.  Rechts unter **Reviewers**: Trag die andere Person ein. So bittet ihr euch gegenseitig um ein Review.
@@ -289,18 +289,14 @@ Noch keinen Ordner vorbereitet? Das ist in Ordnung. Du bekommst gleich einen Üb
 Eine Minute. Die Fragen stehen auf der Seite «Dein eigenes Projekt vorbereiten». Die meisten haben sie noch nicht beantwortet, das ist in Ordnung: Wir beantworten sie jetzt, und wer keinen Ordner hat, arbeitet mit dem Übungsordner, den Link stelle ich vor den Breakout-Räumen in den Chat. Ein versteckter Ordner `.git` im eigenen Ordner kann vorkommen, wie bei der Übung in Workshop 1. Er wird nicht mitkopiert. Das behandle ich heute nicht eigens.
 :::
 
-## Welche Dateien zeigt Git? {.smaller}
+## Was zeigt Git bei Word und Excel? {.smaller}
 
-| Datei                              | Was Git zeigt                          |
-|------------------------------------|----------------------------------------|
-| Text: `.md`, `.csv`, `.txt`, Code  | jede geänderte Zeile                   |
-| Word, Excel, PowerPoint, PDF       | dass sich die Datei geändert hat       |
-| Bilder                             | altes und neues Bild nebeneinander     |
+![](bilder/zeichnung-formate.svg){width="74%" fig-alt="Zeichnung mit zwei Feldern. Links die Textdatei rezept.md: Die alte Zeile 200 g Mehl steht rot mit einem Minus, die neue Zeile 250 g Mehl grün mit einem Plus, darunter steht jede geänderte Zeile. Rechts die Word-Datei angebot.docx: eine graue Fläche und der Satz Die Datei hat sich geändert, darunter steht dass sie sich geändert hat."}
 
-Git bewahrt jede Fassung von jeder Datei auf. Zeile für Zeile lesen kannst du die Änderung bei Textdateien.
+Git bewahrt jede Fassung von jeder Datei auf, auch von Word und Excel. Zeile für Zeile lesen kannst du die Änderung bei Textdateien.
 
 ::: {.notes}
-Darum war das Rezept eine Markdown-Datei und eine CSV-Datei. Word-Dateien dürfen ins Repository, der Vergleich zeigt dann nichts Lesbares.
+Die Frage kam aus der Gruppe: Mein Projekt besteht nicht aus Textdateien, funktioniert das Nachverfolgen dann wie beim Rezept? Links: Bei Text (`.md`, `.csv`, `.txt`, Code) zeigt GitHub Desktop im Reiter Changes jede geänderte Zeile, rot die alte, grün die neue. Darum war das Rezept eine Markdown-Datei und eine CSV-Datei. Rechts: Bei Word, Excel, PowerPoint und PDF zeigt GitHub Desktop, dass sich die Datei geändert hat, den Inhalt zeigt es nicht. Bei Bildern stehen altes und neues Bild nebeneinander. Solche Dateien dürfen ins Repository: Jede Fassung bleibt erhalten, und du kannst zu jeder zurück. Was fehlt, ist der lesbare Vergleich. Dafür schreibst du in die Commit-Nachricht, was sich geändert hat. Die Zeichnung kann ein echtes Bildschirmfoto aus GitHub Desktop ersetzen, beide Fälle nebeneinander, als Datei `bilder/formate-github-desktop.png`.
 :::
 
 ## Was ich gleich mache {.smaller}
@@ -349,7 +345,7 @@ Der zweite Durchgang, als rainbow-train. Die drei Fragen im Finder stellen. Repo
 [Ihr seid dran]{.dran .ihr}
 
 ::: hand
-Die Schritte stehen auch auf der Seite [gitklar.ch/airetreat-01/eigenes-projekt.html](https://gitklar.ch/airetreat-01/eigenes-projekt.html), der Link steht im Chat.
+Die Schritte zum Durcharbeiten: [gitklar.ch/airetreat-01/eigenes-projekt.html](https://gitklar.ch/airetreat-01/eigenes-projekt.html#im-workshop)
 :::
 
 ::: aufgabe
@@ -363,40 +359,74 @@ Zu zweit im selben Breakout-Raum wie vorhin, 15 Minuten. Jede Person arbeitet am
 6.  Öffne das Repository auf GitHub und prüfe, dass dort **Private** steht.
 :::
 
-Du möchtest nach dem Kurs Unterstützung? Füge `larnsce` unter **Settings**, **Collaborators** hinzu.
+::: hand
+Du möchtest Unterstützung an deinem Projekt? Lade mich ein: `larnsce` unter **Settings**, **Collaborators**. Ich schaue gern hinein.
+:::
 
 {{< countdown "15:00" >}}
 
 ::: {.notes}
-10:35, 15 Minuten, bis 10:50. Wer kein Projekt hat, arbeitet mit dem Übungsordner: Den Link zu `uebung-projekt.zip` stelle ich in den Zoom-Chat, bevor die Räume öffnen. Herunterladen, entpacken, nach «Dokumente» verschieben, dann dieselben Schritte wie alle. Auf Windows entsteht beim Entpacken oft ein Ordner im Ordner (`uebung-projekt/uebung-projekt`), der innere ist der richtige. Im Ordner liegt mit Absicht eine Datei `passwort.txt`: Wer den Ordner prüft, findet sie und lässt sie aus dem Commit. Niemand muss den Bildschirm teilen. Die Räume werden nicht aufgezeichnet. Bei 10:47 als Nachricht an alle Räume: noch drei Minuten. Wer nicht fertig wird, macht mit der Seite weiter. Schlusssatz nach der Rückkehr: Ab jetzt ist der geklonte Ordner dein Projekt. Der alte bekommt die Endung «alt».
+10:35, 15 Minuten, bis 10:50. Wer kein Projekt hat, arbeitet mit dem Übungsordner: Den Link zu `uebung-projekt.zip` stelle ich in den Zoom-Chat, bevor die Räume öffnen. Herunterladen, entpacken, nach «Dokumente» verschieben, dann dieselben Schritte wie alle. Auf Windows entsteht beim Entpacken oft ein Ordner im Ordner (`uebung-projekt/uebung-projekt`), der innere ist der richtige. Im Ordner liegt mit Absicht eine Datei `passwort.txt`: Wer den Ordner prüft, findet sie und lässt sie aus dem Commit. Niemand muss den Bildschirm teilen. Die Räume werden nicht aufgezeichnet. Bei 10:47 als Nachricht an alle Räume: noch drei Minuten. Wer nicht fertig wird, macht mit der Seite weiter. Die Einladung am Ende der Folie laut sagen: Wer Unterstützung möchte, lädt larnsce als Collaborator ein, und ich melde mich im Repository. Schlusssatz nach der Rückkehr: Ab jetzt ist der geklonte Ordner dein Projekt. Der alte bekommt die Endung «alt».
 :::
 
 # Aufgaben und Projekte {background-color="#1e5a46"}
 
-## Ein Projekt, ein Ordner
+## Was ist ein Projekt? {.smaller}
 
-::: {.r-stack}
-![](bilder/zeichnung-ordner-1.png){width="70%" fig-alt="Zeichnung: ein Ordner mit dem Namen mein-projekt. Ein Projekt, ein Ordner."}
-
-![](bilder/zeichnung-ordner-2.png){.fragment .fade-in width="70%" fig-alt="Zeichnung: An den Ordner sind drei Zettel geheftet, auf jedem steht Issue."}
+::::: {.columns}
+::: {.column width="54%"}
+-   **Eine Einheit:** ein Ergebnis, ein Kreis von Personen, eine Geschichte
+-   **Die Gewohnheit:** sehr viel in einem Ordner
+-   **Die Probe:** Dürfen dieselben Personen alles darin sehen? Gebe ich es als Ganzes weiter? Hat es eigene Aufgaben?
+-   **Dann:** ein Projekt, ein Ordner, ein Repository
 :::
 
+::: {.column width="46%"}
+:::: {.ordner-ausschnitt}
+::: {.r-stack}
+![](bilder/zeichnung-ordner-1.png){fig-alt="Zeichnung: ein Ordner mit dem Namen mein-projekt. Ein Projekt, ein Ordner."}
+
+![](bilder/zeichnung-ordner-2.png){.fragment .fade-in fig-alt="Zeichnung: An den Ordner sind drei Zettel geheftet, auf jedem steht Issue."}
+:::
+::::
+:::
+:::::
+
 ::: {.notes}
-10:50, 3 Minuten. Erstes Bild: Dein Projekt ist ein Ordner, und dieser Ordner ist jetzt ein Repository. Zweites Bild: Aufgaben hängen am Projekt. Auf GitHub heissen sie Issues. Ihr kennt sie aus der Vorbereitung, dort habe ich sie für euch geschrieben. Ab heute schreibt ihr sie für euch selbst.
+10:50, 5 Minuten für diese und die nächste Folie. Erst allgemein: Ein Projekt ist eine Einheit. Es hat ein Ergebnis, einen Kreis von Personen, die daran arbeiten oder mitlesen, und eine eigene Geschichte. Wir neigen dazu, sehr viel in einen Ordner zu legen: alle Kund:innen, alle Jahre, alles zu einem Thema. Ein Repository hat aber eine Sichtbarkeit und einen Kreis von Personen für alles, was darin liegt. Darum die Probe mit drei Fragen. Dreimal Ja: Es ist ein Projekt, es bekommt einen eigenen Ordner, und dieser Ordner wird ein Repository. Ein Nein: Teile es auf. Ein Klick, zweites Bild: Aufgaben hängen am Projekt. Auf GitHub heissen sie Issues. Ihr kennt sie aus der Vorbereitung, dort habe ich sie für euch geschrieben. Ab heute schreibt ihr sie für euch selbst.
+:::
+
+## Mein Beispiel: openwashdata
+
+![](bilder/zeichnung-openwashdata.svg){width="62%" fig-alt="Zeichnung: In der Organisation openwashdata liegen zwei Repositorys. Das Repository data enthält Issues und keine Dateien. Das Repository guluswm enthält Dateien und eigene Issues. Darunter das Board Dataset pipeline mit den Spalten Idea, Contacted, In work, In review und Published. Ein Pfeil führt von data zum Board, daneben steht Issues als Karten. Ein gestrichelter Pfeil führt von guluswm zum Board, daneben steht können dazukommen."}
+
+::: {.notes}
+Dasselbe an meinem Projekt openwashdata, einer Organisation auf GitHub. Das Repository `data` enthält keine Dateien, es ist die Liste der Ideen: ein Issue pro Datensatz, den wir veröffentlichen könnten. Das Repository `guluswm` ist eine eigene Einheit: ein Datenpaket zu einer Abfallstudie in Gulu, Uganda, mit eigenen Dateien und eigenen Issues, zum Beispiel aus der Durchsicht des Pakets. Das Board «Dataset pipeline» gehört der Organisation und keinem einzelnen Repository. Es zeigt Issues als Karten in Spalten, von Idea bis Published. Heute liegen dort die Issues aus `data`, Issues aus anderen Repositorys können dazukommen. So sehe ich über mehrere Projekte hinweg, was wo steht. Auf der nächsten Folie zeige ich es am Bildschirm.
 :::
 
 ## Issues, Labels und ein Board {.smaller}
 
 [Ich bin dran]{.dran .ich}
 
-Ich zeige ein Projekt, an dem ich arbeite.
+Ich zeige openwashdata am Bildschirm.
 
 -   **Issues:** eine Aufgabe, eine Frage oder eine Idee, mit einem Gespräch darunter
 -   **Labels:** Farben und Wörter, um Issues zu ordnen
 -   **Board:** dieselben Issues in Spalten, von «offen» bis «erledigt»
 
 ::: {.notes}
-10:53, 7 Minuten. Das Projekt ist openwashdata: die Issues in <https://github.com/openwashdata/data/issues>, ein Datensatz pro Issue. Das Board «Dataset pipeline»: <https://github.com/orgs/openwashdata/projects/3>, Ansicht Pipeline (Spalten Idea, Contacted, In work, In review, Published), dann Ansicht All datasets (Tabelle). Eine Karte in eine andere Spalte ziehen. Zum Schluss 30 Sekunden, was mehr geht: <https://github.com/orgs/the-turing-way/projects/12> und <https://github.com/orgs/activist-org/projects/1>.
+10:55, 5 Minuten für die Demo und die nächste Folie. Die Issues in <https://github.com/openwashdata/data/issues>, ein Datensatz pro Issue. Dann ein Blick in <https://github.com/openwashdata/guluswm/issues>: eigene Issues am eigenen Repository. Das Board «Dataset pipeline»: <https://github.com/orgs/openwashdata/projects/3>, Ansicht Pipeline (Spalten Idea, Contacted, In work, In review, Published), dann Ansicht All datasets (Tabelle). Eine Karte in eine andere Spalte ziehen. Das Board ist privat, die Gruppe sieht es auf meinem Bildschirm.
+:::
+
+## Vier Beispiele zum Anschauen {.smaller}
+
+-   **[openwashdata](https://github.com/openwashdata/data/issues):** Datensätze als Issues. Das Board ist privat, du hast es auf meinem Bildschirm gesehen.
+-   **[The Turing Way](https://github.com/orgs/the-turing-way/projects/12):** das Board der Arbeitsgruppe für Community Management
+-   **[activist.org](https://github.com/orgs/activist-org/projects/1):** das Board eines Projekts mit vielen Freiwilligen
+-   **[ggplot2](https://github.com/tidyverse/ggplot2/issues):** ein klassisches Code-Projekt mit Issues, [Labels](https://github.com/tidyverse/ggplot2/labels) und [Milestones](https://github.com/tidyverse/ggplot2/milestones), ohne Board
+
+::: {.notes}
+30 Sekunden, was mehr geht. Die Links sind zum Anschauen nach dem Workshop. The Turing Way und activist.org zeigen öffentliche Boards. ggplot2 ist ein Paket für Grafiken in R: Es ordnet seine Arbeit mit Issues, Labels und Milestones und hat kein Board auf GitHub.
 :::
 
 ## Dein erstes Issue {.smaller}
@@ -422,8 +452,6 @@ Geschafft? Schreib den Titel deines Issues in den Chat.
 11:00, 5 Minuten, alle bleiben im Hauptraum. Zwei, drei Titel aus dem Chat vorlesen.
 :::
 
-# Wie es weitergeht {background-color="#1e5a46"}
-
 ## Die Geschichte, und ein Prompt an einer Änderung
 
 ::: {.r-stack}
@@ -433,47 +461,51 @@ Geschafft? Schreib den Titel deines Issues in den Chat.
 :::
 
 ::: {.notes}
-11:05, 5 Minuten für diese und die zwei nächsten Folien. Erstes Bild: Jeder Commit ist ein Punkt in der Geschichte deines Projekts. Zweites Bild: Arbeitet ein Agent in deinem Ordner, macht er Commits wie du. Am Commit siehst du, was er geändert hat, und kannst es prüfen oder zurücknehmen.
+11:05, 5 Minuten für diese und die nächste Folie und die erste Folie des Abschnitts «Wie es weitergeht». Erstes Bild: Jeder Commit ist ein Punkt in der Geschichte deines Projekts. Zweites Bild: Arbeitet ein Agent in deinem Ordner, macht er Commits wie du. Am Commit siehst du, was er geändert hat, und kannst es prüfen oder zurücknehmen.
 :::
 
 <!--
-Inhalt aus meinem Vortrag am EnhanceR Symposium (Folien «Agents for Scientists»
-und «One case: this deck»), für diese Gruppe neu geschrieben. Die Zahlen und
-die Commits stammen aus dem Repository des Vortrags:
-https://github.com/Global-Health-Engineering/talk-enhancer
+Aufbau nach meinem Vortrag am EnhanceR Symposium (Folien «Agents for
+Scientists» und «One case: this deck»), für diese Gruppe neu geschrieben.
+Der Fall sind die Folien dieses Workshops: die Geschichte der Datei
+workshop/workshop-2.qmd im Repository gitklar/website.
 -->
 
 ## Der Commit hält fest, wer was geschrieben hat {.smaller}
 
-Ein Beispiel: die Folien für einen Vortrag von mir.
+Ein Beispiel: die Folien von heute.
 
 ::::: {.columns}
 ::: {.column width="33%"}
 **1. Meine Worte**
 
-Der Vortrag als Text, in meinen Worten. Mein Commit.
+Der Plan für heute und meine Anmerkungen zu den Folien.
 :::
 
 ::: {.column width="33%"}
-**2. Der Commit des Agenten**
+**2. Die Commits des Agenten**
 
-«Bau die Folien aus dem Text.» Im Commit steht die Zeile `Co-Authored-By: Claude`.
+Im Commit steht eine Zeile wie `Co-Authored-By: Claude`.
 :::
 
 ::: {.column width="33%"}
 **3. Die Änderung**
 
-419 Zeilen neu, 76 entfernt, in 7 Dateien. Jede kann ich lesen und zurücknehmen.
+Jede Zeile, rot und grün. Ich kann sie lesen und zurücknehmen.
 :::
 :::::
+
+[Die Geschichte dieser Folien auf GitHub](https://github.com/gitklar/website/commits/main/workshop/workshop-2.qmd)
 
 ::: hand
 Auch der Prompt kann mit jedem Commit abgelegt werden, automatisch, in einem Ordner `prompts`.
 :::
 
 ::: {.notes}
-Das zweite Bild der Zeichnung an einem echten Fall. Der Agent übernimmt die Handgriffe: Commits, Branches, Pull requests. Du hast jeden davon einmal von Hand gemacht und weisst darum, was er tut. Du liest weiter, was sich geändert hat, und du liest den Pull request. 1: Ich habe den Vortrag als Text in meinen Worten geschrieben und committet. 2: Der Agent hat daraus die Folien gebaut. Sein Commit trägt die Zeile «Co-Authored-By: Claude». 3: 419 Zeilen neu, 76 entfernt, in 7 Dateien. Jede kann ich lesen und zurücknehmen. Der Punkt: Eine Geschichte zeigt, was von mir ist und was der Agent geschrieben hat. Das brauchst du, wenn du gegenüber einer Kundin, einem Team oder in einer Publikation sagen willst, wo KI mitgearbeitet hat. Zum Hinweis: Der Commit zeigt die Änderung, den Prompt dazu zeigt er nicht von selbst. Ein Skill für Commits (eine Anleitung, der der Agent bei jedem Commit folgt) legt den Prompt automatisch in einen Ordner `prompts` im Repository. Das richten wir in gitklar nicht ein, es ist ein Thema der Workshops zur Arbeit mit KI-Agenten auf der übernächsten Folie.
+Das zweite Bild der Zeichnung an einem echten Fall: diese Folien. Der Agent übernimmt die Handgriffe: Commits, Branches, Pull requests. Du hast jeden davon einmal von Hand gemacht und weisst darum, was er tut. Du liest weiter, was sich geändert hat, und du liest den Pull request. 1: Der Plan für heute und meine Anmerkungen nach jeder Durchsicht der Folien sind von mir. 2: Ein Agent hat die Folien daraus gebaut und überarbeitet. Diese Commits tragen eine Zeile wie «Co-Authored-By: Claude». 3: Zu jedem Commit zeigt GitHub jede geänderte Zeile. Ich kann sie lesen und zurücknehmen. Wer mag, öffnet den Link: Es ist die Geschichte der Datei `workshop-2.qmd` im öffentlichen Repository `gitklar/website`. Der Punkt: Eine Geschichte zeigt, was von mir ist und was der Agent geschrieben hat. Das brauchst du, wenn du gegenüber einer Kundin, einem Team oder in einer Publikation sagen willst, wo KI mitgearbeitet hat. Zum Hinweis: Der Commit zeigt die Änderung, den Prompt dazu zeigt er nicht von selbst. Ein Skill für Commits (eine Anleitung, der der Agent bei jedem Commit folgt) kann den Prompt automatisch in einen Ordner `prompts` im Repository legen. Das richten wir in gitklar nicht ein, es ist ein Thema der Workshops zur Arbeit mit KI-Agenten im nächsten Abschnitt.
 :::
+
+# Wie es weitergeht {background-color="#1e5a46"}
 
 ## Was ein Agent in deinem Repository macht {.smaller}
 

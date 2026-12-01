@@ -112,6 +112,74 @@ for (const y of [134, 264]) {
   formular.push(line([[554, y + 20], [566, y + 32], [578, y + 20]], { stroke: green, sw: 3 }));
 }
 
+// Zeichnung 4: was Git bei einer Textdatei und bei einer Word-Datei zeigt ---
+// Links die geänderte Zeile rot und grün, wie im Reiter Changes von GitHub
+// Desktop. Rechts die Meldung, dass sich die Datei geändert hat.
+const formate = [];
+const rot = "#b42318", rotHell = "#fbe3e1", gruenHell = "#dcefe3";
+const mono = "Menlo, Consolas, monospace";
+formate.push(text(40, 14, "rezept.md", { size: 30, bold: true }));
+formate.push(rect(40, 64, 340, 300, { sw: 3 }));
+formate.push(text(62, 86, "## Zutaten", { size: 21, family: mono }));
+formate.push(rect(52, 126, 316, 38, { fill: rotHell, fillStyle: "solid", stroke: rotHell }));
+formate.push(text(62, 133, "– 200 g Mehl", { size: 21, bold: true, color: rot, family: mono }));
+formate.push(rect(52, 170, 316, 38, { fill: gruenHell, fillStyle: "solid", stroke: gruenHell }));
+formate.push(text(62, 177, "+ 250 g Mehl", { size: 21, bold: true, color: green, family: mono }));
+formate.push(text(88, 226, "3 Eier", { size: 21, family: mono }));
+formate.push(text(88, 266, "5 dl Milch", { size: 21, family: mono }));
+formate.push(text(88, 306, "1 Prise Salz", { size: 21, family: mono }));
+formate.push(text(210, 380, "jede geänderte Zeile", { size: 24, bold: true, color: green, anchor: "middle" }));
+formate.push(text(420, 14, "angebot.docx", { size: 30, bold: true }));
+formate.push(rect(420, 64, 340, 300, { sw: 3 }));
+formate.push(rect(450, 96, 280, 130, { fill: "#b9b9b9", fillStyle: "hachure", stroke: "#b9b9b9" }));
+formate.push(text(590, 252, "Die Datei hat sich", { size: 22, bold: true, anchor: "middle" }));
+formate.push(text(590, 282, "geändert.", { size: 22, bold: true, anchor: "middle" }));
+formate.push(text(590, 380, "dass sie sich geändert hat", { size: 24, bold: true, color: soft, anchor: "middle" }));
+
+// Zeichnung 5: openwashdata, zwei Repositorys und ein Board ----------------
+// Die Organisation mit dem Repository data (Issues, keine Dateien) und dem
+// Repository guluswm (ein Datenpaket mit eigenen Dateien und eigenen Issues).
+// Darunter das Board der Organisation, das Issues als Karten in Spalten zeigt.
+const owd = [];
+const zettel = (x, y, a) => {
+  owd.push(rect(x, y, 76, 46, { fill: white, fillStyle: "solid", angle: a, sw: 2.5 }));
+  owd.push(text(x + 38, y + 11, "Issue", { size: 19, anchor: "middle", angle: a }));
+};
+const mappe = (x, name, unter) => {
+  owd.push(line([[x, 110], [x, 88], [x + 90, 88], [x + 108, 110]], { sw: 3 }));
+  owd.push(rect(x, 110, 290, 160, { sw: 3 }));
+  owd.push(text(x + 18, 118, name, { size: 30, bold: true }));
+  owd.push(text(x + 18, 156, unter, { size: 19, color: soft }));
+};
+owd.push(text(40, 8, "Organisation openwashdata", { size: 27, bold: true }));
+owd.push(rect(20, 54, 760, 232, { sw: 3 }));
+mappe(50, "data", "Issues, keine Dateien");
+zettel(72, 200, -0.06); zettel(160, 208, 0.05); zettel(248, 198, -0.04);
+mappe(460, "guluswm", "Dateien und eigene Issues");
+for (const x of [480, 528, 576]) owd.push(rect(x, 198, 38, 54, { fill: pale, fillStyle: "solid", sw: 2 }));
+zettel(650, 204, 0.05);
+// die Pfeile zum Board
+const pfeil = (x, o) => {
+  owd.push(line([[x, 292], [x, 372]], { stroke: green, sw: 3, ...o }));
+  owd.push(line([[x - 12, 360], [x, 374], [x + 12, 360]], { stroke: green, sw: 3 }));
+};
+pfeil(128, {});
+owd.push(text(146, 300, "Issues als Karten", { size: 19, bold: true, color: green }));
+pfeil(672, { dash: [9, 9] });
+owd.push(text(654, 300, "können dazukommen", { size: 19, color: soft, anchor: "end" }));
+// das Board
+owd.push(text(400, 338, "Board «Dataset pipeline»", { size: 24, bold: true, anchor: "middle" }));
+owd.push(rect(60, 380, 680, 170, { sw: 3 }));
+["Idea", "Contacted", "In work", "In review", "Published"].forEach((name, i) => {
+  const x = 60 + i * 136;
+  if (i > 0) owd.push(line([[x, 380], [x, 550]], { sw: 2 }));
+  owd.push(text(x + 68, 390, name, { size: 18, bold: true, anchor: "middle" }));
+  const karten = [3, 1, 2, 1, 1][i];
+  for (let k = 0; k < karten; k += 1) {
+    owd.push(rect(x + 18, 426 + k * 38, 100, 28, { fill: yellow, fillStyle: "solid", sw: 2 }));
+  }
+});
+
 // Schreiber ---------------------------------------------------------------
 const gen = rough.generator();
 
@@ -124,14 +192,14 @@ function svgOf(shapes, w, h) {
     };
     let body = "";
     if (s.t === "text") {
-      body = `<text x="${s.x}" y="${s.y + s.size * 0.85}" font-family="${font}" font-size="${s.size}" font-weight="${s.bold ? 700 : 400}" fill="${s.color || ink}" text-anchor="${s.anchor || "start"}">${s.s}</text>`;
+      body = `<text x="${s.x}" y="${s.y + s.size * 0.85}" font-family="${s.family || font}" font-size="${s.size}" font-weight="${s.bold ? 700 : 400}" fill="${s.color || ink}" text-anchor="${s.anchor || "start"}">${s.s}</text>`;
     } else {
       let d;
       if (s.t === "rect") d = gen.rectangle(s.x, s.y, s.w, s.h, o);
       if (s.t === "ellipse") d = gen.ellipse(s.cx, s.cy, s.w, s.h, o);
       if (s.t === "line") d = s.curve ? gen.curve(s.points, o) : gen.linearPath(s.points, o);
       for (const p of gen.toPaths(d)) {
-        body += `<path d="${p.d}" stroke="${p.stroke}" stroke-width="${p.strokeWidth}" fill="${p.fill || "none"}" stroke-linecap="round" stroke-linejoin="round"/>`;
+        body += `<path d="${p.d}" stroke="${p.stroke}" stroke-width="${p.strokeWidth}" fill="${p.fill || "none"}"${s.dash ? ` stroke-dasharray="${s.dash.join(" ")}"` : ""} stroke-linecap="round" stroke-linejoin="round"/>`;
       }
     }
     if (s.angle) {
@@ -187,6 +255,8 @@ function excalidrawOf(shapes) {
 ordner.forEach((s, i) => { s.seed = 200 + i * 7; });
 ort.forEach((s, i) => { s.seed = 900 + i * 7; });
 formular.forEach((s, i) => { s.seed = 1500 + i * 7; });
+formate.forEach((s, i) => { s.seed = 2100 + i * 7; });
+owd.forEach((s, i) => { s.seed = 2700 + i * 7; });
 
 for (let step = 1; step <= 4; step += 1) {
   const shown = ordner.filter((s) => s.step <= step && !(s.until && step > s.until));
@@ -197,4 +267,8 @@ fs.writeFileSync(path.join(out, "zeichnung-ort.svg"), svgOf(ort, 800, 520));
 fs.writeFileSync(path.join(out, "zeichnung-ort.excalidraw"), excalidrawOf(ort));
 fs.writeFileSync(path.join(out, "zeichnung-formular.svg"), svgOf(formular, 800, 410));
 fs.writeFileSync(path.join(out, "zeichnung-formular.excalidraw"), excalidrawOf(formular));
+fs.writeFileSync(path.join(out, "zeichnung-formate.svg"), svgOf(formate, 800, 420));
+fs.writeFileSync(path.join(out, "zeichnung-formate.excalidraw"), excalidrawOf(formate));
+fs.writeFileSync(path.join(out, "zeichnung-openwashdata.svg"), svgOf(owd, 800, 570));
+fs.writeFileSync(path.join(out, "zeichnung-openwashdata.excalidraw"), excalidrawOf(owd));
 console.log("geschrieben");
