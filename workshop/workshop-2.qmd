@@ -38,7 +38,10 @@ format:
 ## Zum Ankommen {.smaller}
 
 ::: aufgabe
-Schreib in den Chat: **Was hast du seit dem 17. November mit GitHub gemacht?**
+Schreib zwei Dinge in den Chat:
+
+1.  **Deinen GitHub-Benutzernamen**
+2.  **Was hast du seit dem 17. November mit GitHub gemacht?**
 
 Ein Stichwort reicht. Auch «nichts» ist eine Antwort.
 :::
@@ -50,7 +53,7 @@ Wir zeichnen auf.
 :::
 
 ::: {.notes}
-09:30. Aufnahme starten und sagen. Zwei, drei Antworten aus dem Chat vorlesen.
+09:30. Aufnahme starten und sagen. Zwei, drei Antworten aus dem Chat vorlesen. Die Benutzernamen brauche ich für die Paare im Review: Aus dem Chat und der Teilnehmerliste entsteht bis 09:45 die Liste der Räume.
 :::
 
 ## Heute {.smaller}
